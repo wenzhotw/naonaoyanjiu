@@ -158,29 +158,104 @@ body.flow{overflow:auto;background:var(--paper)}
 nav span{white-space:nowrap}
 .flow nav{gap:6px;font-size:14px}.flow #notes{display:none}.flow select{max-width:150px}.flow button{padding:6px 10px}
 
+/* v6 */
+.cover h1.en{font-size:72px;font-family:Georgia,"Noto Serif",serif;letter-spacing:0}
+.cover .en2{font-size:30px;color:#e6f3ef;font-family:Georgia,"Noto Serif",serif}
+.cover .zh{font-size:34px;font-weight:800;color:#ffd28a;margin-top:18px}
+.asks.four{gap:12px}.asks.four .ask{padding:11px 22px}.asks.four .ask b{font-size:26px}.asks.four small{font-size:19px}.asks.four .ask .n{width:46px;height:46px;font-size:24px}
+.dia .judge rect{fill:#fff;stroke:var(--accent);stroke-width:3;stroke-dasharray:8 5}
+.model text{font-size:24px;font-weight:800;text-anchor:middle;fill:var(--ink)}
+.model text.s{font-size:18px;font-weight:400;fill:var(--muted)}
+.model text.s2{font-size:20px;font-weight:700;fill:#7a4a08}
+.model .c1{fill:#fff4e2;stroke:var(--accent2);stroke-width:3}.model .c2{fill:var(--soft);stroke:var(--accent);stroke-width:3}.model .c3{fill:#f6f9f8;stroke:var(--accent);stroke-width:3}.model .st{fill:#fff4e2;stroke:var(--accent2);stroke-width:2}.model .c4{fill:#fdecea;stroke:#c0504d;stroke-width:3}.model .c5{fill:var(--accent)}
+.model .c5+text,.model .c5~text{fill:#fff}
+.ln{stroke:var(--accent);stroke-width:4}.fb{fill:none;stroke:var(--accent2);stroke-width:3;stroke-dasharray:10 6}
+.model text.fbt{font-size:19px;font-weight:700;fill:#a5650c}
+.model text.tag2{font-size:16px;font-weight:800;fill:var(--accent);letter-spacing:.1em}
+.stages{display:flex;align-items:center;gap:8px}
+.stg{flex:1;border:2px solid var(--line);border-radius:14px;padding:12px 14px;text-align:center;font-size:21px}
+.stg.hub{border-color:var(--accent2);background:#fffaf1}
+.stg svg{width:100%;height:auto;max-height:220px}
+.sarr{font-size:40px;color:var(--accent);font-weight:800}
+.net .p{fill:var(--soft);stroke:var(--accent);stroke-width:3}.net .a{fill:#fff4e2;stroke:var(--accent2);stroke-width:3}
+.net text{font-size:18px;font-weight:800;text-anchor:middle;fill:#7a4a08}
+.net .pp{stroke:var(--accent);stroke-width:4}.net .pp.dash{stroke-dasharray:6 6;stroke-width:2;opacity:.6}
+.net .pa{stroke:var(--accent2);stroke-width:4}.net .pa.thin{stroke-width:2;stroke-dasharray:4 4}.net .pa.bold{stroke-width:7}
+.ladder{display:flex;align-items:stretch;gap:6px}
+.rung{flex:1;border-radius:12px;padding:16px 12px;text-align:center;font-size:25px}
+.rung small{font-size:17px}
+.r1{background:#fff4e2;border:3px solid var(--accent2)}.r2{background:#f3f6f5;border:2px solid var(--line)}.r3{background:#e9f1ee;border:2px solid var(--line)}.r4{background:var(--accent);color:#fff}.r4 small{color:#cfe6df}
+.gapx{align-self:center;font-size:40px;font-weight:800;color:#c0504d}
+.illu{margin:10px 0 0;text-align:center;border-top:4px solid #c0504d;border-left:4px solid #c0504d;border-right:4px solid #c0504d;height:22px;border-radius:10px 10px 0 0;position:relative;margin-left:8%;margin-right:8%;transform:scaleY(-1)}
+.illu .brace{display:inline-block;transform:scaleY(-1);position:relative;top:16px;background:#fff;padding:0 14px;color:#c0504d;font-weight:800;font-size:22px}
+.repair{margin-top:44px;font-size:22px;background:var(--accent);color:#fff;border-radius:10px;padding:16px 22px}.repair b{color:#ffd28a}
+.chain{display:flex;align-items:stretch;gap:12px}
+.ch{flex:1;border:2px solid var(--line);border-radius:14px;padding:22px;text-align:center;font-size:26px}
+.ch .ico{display:grid;place-items:center;width:70px;height:70px;margin:0 auto 10px;border-radius:50%;background:#fff4e2;border:3px solid var(--accent2);font-size:32px;font-weight:800;color:#a5650c}
+.ch.accent{background:var(--soft);border-color:var(--accent)}
+.carr{align-self:center;font-size:40px;color:var(--accent);font-weight:800}
+.lineage text{font-size:21px;font-weight:800;text-anchor:middle;fill:var(--ink)}
+.lineage text.s{font-size:17px;font-weight:400;fill:var(--muted)}
+.lineage .src rect{fill:var(--soft);stroke:var(--accent);stroke-width:2}.lineage .src.alt rect{fill:#fff4e2;stroke:var(--accent2)}
+.lineage .box text{fill:#fff;font-size:26px}.lineage .box text.s{fill:#cfe6df;font-size:18px}
+.lineage .new rect{fill:#fffaf1;stroke:var(--accent2);stroke-width:3;stroke-dasharray:8 5}.lineage .new text{font-size:20px;font-weight:700}.lineage .new text.h{fill:#a5650c;font-size:22px}
+.rqbar{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:14px}
+.rqbar span{text-align:center;font-size:18px;font-weight:800;padding:8px;border-radius:8px;background:#f3f6f5;color:var(--muted)}
+.rqbar .b2{background:var(--accent);color:#fff}.rqbar .b3{background:#c0504d;color:#fff}.rqbar .b4{background:#a5650c;color:#fff}
+.rqs3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rqs3 .rqc{font-size:21px;padding:16px 18px;border-width:3px}
+.rqs3 .c-a{border-color:var(--accent)}.rqs3 .c-a .tag{background:var(--accent)}.rqs3 .c-a b{color:var(--accent)}
+.rqs3 .c-b{border-color:#c0504d}.rqs3 .c-b .tag{background:#c0504d}.rqs3 .c-b b{color:#c0504d}
+.rqs3 .c-c{border-color:#a5650c}.rqs3 .c-c .tag{background:#a5650c}.rqs3 .c-c b{color:#a5650c}
+.method{display:flex;align-items:stretch;gap:6px}
+.ph{flex:1.25;border-radius:14px;padding:14px 16px;font-size:18px;background:var(--soft);border:2px solid var(--accent);position:relative}
+.ph h3{font-size:22px}.ph ul,.ph ol{margin:4px 0 0;padding-left:1.2em}.ph li{margin:2px 0}
+.pn{display:inline-block;background:var(--accent);color:#fff;font-size:14px;font-weight:800;padding:2px 10px;border-radius:999px;margin-bottom:6px}
+.ph.p3{background:#fffaf1;border:2px dashed var(--accent2)}.ph.p3 .pn{background:var(--accent2)}
+.flag{display:inline-block;margin-top:8px;font-size:14px;font-weight:800;color:#a5650c;background:#fff4e2;border:1px solid var(--accent2);padding:2px 8px;border-radius:6px}
+.opt{margin-top:10px;border:2px dashed #8a9a96;border-radius:10px;padding:6px 10px;font-weight:700;background:#fff;font-size:16px}.opt small{font-size:13px;font-weight:400}
+.ph.out{flex:.9;background:var(--accent);color:#fff;display:flex;flex-direction:column;justify-content:center;text-align:center}.ph.out .pn{background:#ffd28a;color:#14231f;align-self:center}
+.marr{align-self:center;font-size:34px;color:var(--accent);font-weight:800;text-align:center;line-height:1}.marr small{font-size:12px;color:var(--muted);font-weight:400}
+.unitbar{margin-top:16px;display:flex;gap:18px;align-items:center;font-size:20px;border:2px solid var(--line);border-radius:10px;padding:10px 18px}.unitbar b{color:var(--accent);white-space:nowrap}.unitbar span{color:var(--muted)}
+.tline{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative;margin-top:20px}
+.tline:before{content:"";position:absolute;left:8%;right:8%;top:30px;height:4px;background:var(--line)}
+.tl{text-align:center;padding:0 10px;position:relative;font-size:22px}
+.tl span{display:grid;place-items:center;width:60px;height:60px;margin:0 auto 12px;border-radius:50%;background:#fff;border:4px solid var(--accent);font-weight:800;color:var(--accent);position:relative}
+.tl.done span{background:var(--accent);color:#fff}.tl.gate span{border-color:#c0504d;color:#c0504d;background:#fdecea}.tl.gate b{color:#c0504d}
+.tl small{font-size:17px}
+.flow .stages,.flow .ladder,.flow .chain,.flow .method{flex-direction:column}
+.flow .sarr,.flow .carr,.flow .marr,.flow .gapx{transform:rotate(90deg)}.flow .gapx{transform:none}
+.flow .rqs3,.flow .rqbar,.flow .tline{grid-template-columns:1fr}.flow .tline:before{display:none}
+.flow .rung,.flow .ch,.flow .stg,.flow .ph,.flow .rqs3 .rqc,.flow .tl{font-size:16px}
+.flow .illu{display:none}.flow .repair{margin-top:14px;font-size:16px}
+.flow .cover h1.en{font-size:34px}.flow .cover .en2{font-size:18px}.flow .cover .zh{font-size:20px}
+.flow .unitbar{flex-direction:column;font-size:15px}
+.dia.model,.dia.lineage{max-height:470px}
+.illu{margin-top:22px}
+.lineage .src text{font-size:18px}.lineage .src text.s{font-size:16px}
 </style></head><body>
 <div id="viewport"><div id="stage">
-<!-- 1 -->
 <section class="slide cover" data-title="封面">
-<div class="kicker">研究構想討論｜2026.12.15</div>
-<h1>社團成員為什麼<br>先問 AI、請 AI 代傳？</h1>
-<p class="lead">多 AI 共用信箱中的溝通路徑與現場協調</p>
-<p class="english">The Emergence of AI Communication Hubs — 學生組織共用信箱中的求助、委託轉達與現場協調</p>
-<div class="byline"><b>何則文</b>｜政大 日文系・人工智慧雙主修<span>與 侯宗佑老師 討論</span></div>
-<p class="foot">題目暫定｜目前是研究構想與文獻整理，尚未分析社團原信</p>
-<aside class="notes">講者提示｜開場先說：今天以這份簡報和問卷 v0.2 為準；資料夾裡較早的「瑪瑙人格／團隊動力」文件是舊方向，新方向最接近舊稿 RQ2（協調方式與角色分工的變化）。</aside>
+<div class="kicker">研究構想討論｜2026.12.15｜何則文 × 侯宗佑老師</div>
+<h1 class="en">When AI Becomes the Broker</h1>
+<p class="lead en2">How Anthropomorphized AI Agents Reshape Coordination Dynamics in Organizations</p>
+<p class="zh">當 AI 成為掮客：擬人化 AI 代理如何重塑組織的協調動力</p>
+<p class="english">A case study of a student organization（政大金融科技創新實驗室 FTL）</p>
+<div class="byline"><b>何則文</b>｜政大 日文系・人工智慧雙主修<span>題目與理論皆為草擬</span></div>
+<p class="foot">目前是研究構想與文獻整理，尚未分析社團原信</p>
+<aside class="notes">講者提示｜今天以這份簡報和問卷 v0.2 為準。較早的「瑪瑙人格／團隊動力」舊方向，透過「擬人化」這條線併進新框架。</aside>
 </section>
-<!-- 2 -->
+
 <section class="slide" data-title="今天想請老師幫忙">
 <div class="kicker">今天的目的</div>
-<h2>今天想請老師幫我做三個決定</h2>
-<div class="asks">
-<div class="ask"><span class="n">1</span><div><b>研究問題要收斂到哪裡？</b><small>「溝通路徑」與「安排與現場」兩條主線一起做，還是先做一條？</small></div></div>
-<div class="ask"><span class="n">2</span><div><b>問卷要當主資料，還是篩選工具？</b><small>38 人、單一社團、每人回憶一件事，夠不夠？</small></div></div>
-<div class="ask"><span class="n">3</span><div><b>倫理與 IRB 怎麼安排？</b><small>我是社團幹部兼 AI 設定者；老師是否願意擔任主持人？時程？</small></div></div>
+<h2>今天想請老師幫我做四個決定</h2>
+<div class="asks four">
+<div class="ask"><span class="n">1</span><div><b>要不要走「生成理論」的定位？</b><small>從單一個案提出代理掮客理論（草擬）</small></div></div>
+<div class="ask"><span class="n">2</span><div><b>研究問題收斂到哪裡？</b><small>掮客化、定案錯覺、修補工作：全做或先做一條</small></div></div>
+<div class="ask"><span class="n">3</span><div><b>資料以什麼為主？</b><small>問卷當主資料，還是篩選＋訪談編碼為主</small></div></div>
+<div class="ask"><span class="n">4</span><div><b>倫理與 IRB</b><small>我是幹部兼 AI 設定者；老師是否願意擔任主持人？</small></div></div>
 </div>
-<div class="agenda"><span>現象 <i>2–6′</i></span><span>研究問題 <i>6–12′</i></span><span>問卷與樣本 <i>12–17′</i></span><span>倫理與下一步 <i>17–20′</i></span></div>
-<aside class="notes">講者提示｜先把要老師決定的事講出來，讓老師邊聽邊想。最後一頁會回到這三題。</aside>
+<aside class="notes">講者提示｜先把要老師決定的事講出來，最後一頁會回到這四題。</aside>
 </section>
 <!-- 3 -->
 <section class="slide" data-title="場域：一個信箱、多個 AI">
@@ -229,48 +304,113 @@ nav span{white-space:nowrap}
 <p class="take">不先假定發生了事故；要看團隊怎麼把「看似完整的安排」修成「現場能執行的版本」。</p>
 <aside class="notes">講者提示｜是否有人真的採信、最後如何收尾，還待證據。</aside>
 </section>
-<!-- 6 -->
-<section class="slide" data-title="主線 A：溝通路徑">
-<div class="kicker">主線 A｜溝通路徑</div>
-<h2>代傳之後，人會回到直接溝通，還是一直繞經 AI？</h2>
-<div class="paths">
-<div class="pathcard">
-<h3>牽線</h3>
-<svg viewBox="0 0 460 170" role="img" aria-label="牽線：A 經 AI 聯絡 B，之後 A 與 B 直接協調"><g class="mini">
-<circle cx="50" cy="55" r="34" class="p"/><text x="50" y="62">A</text>
-<rect x="190" y="25" width="80" height="60" rx="30" class="a"/><text x="230" y="62">AI</text>
-<circle cx="410" cy="55" r="34" class="p"/><text x="410" y="62">B</text>
-<line x1="86" y1="55" x2="186" y2="55" class="e"/><line x1="274" y1="55" x2="374" y2="55" class="e"/>
-<path d="M60 92 Q230 175 400 92" class="e strong"/><text x="230" y="160" class="lbl">後續：A ↔ B 直接談</text></g></svg>
-<p>AI 讓人接上線，之後由成員直接協調。</p></div>
-<div class="pathcard alt">
-<h3>持續中轉</h3>
-<svg viewBox="0 0 460 170" role="img" aria-label="持續中轉：每一輪追問與確認都仍經過 AI"><g class="mini">
-<circle cx="50" cy="55" r="34" class="p"/><text x="50" y="62">A</text>
-<rect x="190" y="25" width="80" height="60" rx="30" class="a"/><text x="230" y="62">AI</text>
-<circle cx="410" cy="55" r="34" class="p"/><text x="410" y="62">B</text>
-<line x1="86" y1="48" x2="186" y2="48" class="e strong"/><line x1="86" y1="64" x2="186" y2="64" class="e strong"/>
-<line x1="274" y1="48" x2="374" y2="48" class="e strong"/><line x1="274" y1="64" x2="374" y2="64" class="e strong"/>
-<text x="230" y="140" class="lbl">後續：A ↔ AI ↔ B</text></g></svg>
-<p>下一輪追問、確認或異議，仍回到 AI。</p></div>
-</div>
-<p class="take">候選機制：個人反覆選擇低摩擦的聯絡方式，逐漸改變整個團隊的溝通路徑。</p>
-<aside class="notes">講者提示｜圖示為概念，不是社團實測。要看同一件事的第二、第三輪找誰。</aside>
+
+<section class="slide" data-title="理論草擬：核心主張">
+<div class="kicker">理論草擬｜代理掮客理論 Agentic Brokerage Theory</div>
+<h2>成員把兩個協調判斷交給 AI，AI 就從工具變成掮客</h2>
+<svg class="dia" viewBox="0 0 1100 330" role="img" aria-label="成員把找誰與算不算定案兩個判斷交給 AI，AI 從工具變成掮客">
+<defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6f6b"/></marker></defs>
+<g class="node person"><circle cx="110" cy="165" r="70"/><text x="110" y="160">組織成員</text><text x="110" y="190" class="s">原本自己判斷</text></g>
+<g class="node judge"><rect x="290" y="55" width="300" height="80" rx="12"/><text x="440" y="92">① 該找誰？</text><text x="440" y="120" class="s">who to contact</text></g>
+<g class="node judge"><rect x="290" y="195" width="300" height="80" rx="12"/><text x="440" y="232">② 事情定了嗎？</text><text x="440" y="260" class="s">is it settled</text></g>
+<line x1="182" y1="140" x2="284" y2="100" class="edge" marker-end="url(#ar2)"/><line x1="182" y1="190" x2="284" y2="232" class="edge" marker-end="url(#ar2)"/>
+<line x1="594" y1="95" x2="700" y2="150" class="edge" marker-end="url(#ar2)"/><line x1="594" y1="235" x2="700" y2="180" class="edge" marker-end="url(#ar2)"/>
+<g class="node ai"><rect x="706" y="110" width="150" height="110" rx="55"/><text x="781" y="160">AI 代理</text><text x="781" y="190" class="s">擬人化</text></g>
+<line x1="860" y1="165" x2="930" y2="165" class="edge" marker-end="url(#ar2)"/>
+<g class="node box"><rect x="936" y="115" width="150" height="100" rx="14"/><text x="1011" y="160">工具→</text><text x="1011" y="192">掮客</text></g>
+</svg>
+<p class="take">理論是<b>從單一個案生成</b>（theory-generating），不是驗證（theory-testing）。</p>
+<aside class="notes">講者提示｜掮客 = broker（Burt）。「交出兩個判斷」是本研究要觀察的核心，不是已知結果。</aside>
 </section>
-<!-- 7 -->
-<section class="slide" data-title="主線 B：安排與現場">
-<div class="kicker">主線 B｜安排與現場</div>
-<h2>「AI 回了」不等於「事情定了」</h2>
-<div class="neq">
-<div><b>已回覆</b><i>≠</i><b>真人已接手</b></div>
-<div><b>有排程</b><i>≠</i><b>已核准</b></div>
-<div><b>已核准</b><i>≠</i><b>現場可執行</b></div>
+
+<section class="slide" data-title="理論模型總圖">
+<div class="kicker">理論草擬｜模型總圖</div>
+<h2>從擬人化到修補工作：一個會自我強化的循環</h2>
+<svg class="dia model" viewBox="0 0 1120 400" role="img" aria-label="擬人化導致交出兩個判斷，進入掮客化過程，產生定案錯覺，需要修補工作，修補結果回饋影響是否繼續交給 AI">
+<defs><marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0b5f55"/></marker><marker id="ar4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d98a1f"/></marker></defs>
+<g class="m"><rect x="10" y="80" width="190" height="130" rx="14" class="c1"/><text x="105" y="128">擬人化</text><text x="105" y="160" class="s">有名字、有人格</text><text x="105" y="186" class="s">看似可託付</text></g>
+<g class="m"><rect x="235" y="80" width="190" height="130" rx="14" class="c2"/><text x="330" y="128">交出兩個判斷</text><text x="330" y="160" class="s">找誰</text><text x="330" y="186" class="s">定了沒</text></g>
+<g class="m"><rect x="460" y="40" width="240" height="210" rx="14" class="c3"/><text x="580" y="80">掮客化過程</text>
+<rect x="485" y="100" width="190" height="38" rx="19" class="st"/><text x="580" y="126" class="s2">牽線</text>
+<rect x="485" y="148" width="190" height="38" rx="19" class="st"/><text x="580" y="174" class="s2">中轉</text>
+<rect x="485" y="196" width="190" height="38" rx="19" class="st"/><text x="580" y="222" class="s2">預設管道</text></g>
+<g class="m"><rect x="735" y="80" width="170" height="130" rx="14" class="c4"/><text x="820" y="128">定案錯覺</text><text x="820" y="160" class="s">回覆被當成</text><text x="820" y="186" class="s">已確認安排</text></g>
+<g class="m"><rect x="940" y="80" width="170" height="130" rx="14" class="c5"/><text x="1025" y="128">修補工作</text><text x="1025" y="160" class="s">誰重查、重分工</text><text x="1025" y="186" class="s">責任落在誰</text></g>
+<line x1="202" y1="145" x2="230" y2="145" class="ln" marker-end="url(#ar3)"/><line x1="427" y1="145" x2="455" y2="145" class="ln" marker-end="url(#ar3)"/><line x1="702" y1="145" x2="730" y2="145" class="ln" marker-end="url(#ar3)"/><line x1="907" y1="145" x2="935" y2="145" class="ln" marker-end="url(#ar3)"/>
+<path d="M1025 214 L1025 330 L330 330 L330 216" class="fb" marker-end="url(#ar4)"/>
+<text x="680" y="365" class="fbt">回饋：修補是否被看見，影響下一次還要不要交給 AI</text>
+<text x="580" y="290" class="tag2">主線 A</text><text x="820" y="240" class="tag2">主線 B</text><text x="1025" y="240" class="tag2">RQ3</text>
+</svg>
+<aside class="notes">講者提示｜每個方框對應一個要觀察的構念；箭頭是待檢視的命題，不是已確認的因果。回饋迴圈是假設。</aside>
+</section>
+
+<section class="slide" data-title="掮客化三階段">
+<div class="kicker">構念 1｜掮客化過程 Agentic brokering（主線 A 溝通路徑）</div>
+<h2>牽線 → 中轉 → 預設管道：人與人的連線逐漸變細</h2>
+<div class="stages">
+<div class="stg"><h3>① 牽線</h3><svg viewBox="0 0 300 220"><g class="net">
+<line x1="60" y1="60" x2="240" y2="60" class="pp"/><line x1="60" y1="60" x2="60" y2="180" class="pp"/><line x1="240" y1="60" x2="240" y2="180" class="pp"/><line x1="60" y1="180" x2="240" y2="180" class="pp"/><line x1="60" y1="60" x2="240" y2="180" class="pp"/>
+<line x1="60" y1="60" x2="150" y2="120" class="pa thin"/><line x1="240" y1="180" x2="150" y2="120" class="pa thin"/>
+<circle cx="60" cy="60" r="20" class="p"/><circle cx="240" cy="60" r="20" class="p"/><circle cx="60" cy="180" r="20" class="p"/><circle cx="240" cy="180" r="20" class="p"/><circle cx="150" cy="120" r="22" class="a"/><text x="150" y="128">AI</text></g></svg><p>AI 介紹後，人直接談</p></div>
+<div class="sarr">→</div>
+<div class="stg"><h3>② 中轉</h3><svg viewBox="0 0 300 220"><g class="net">
+<line x1="60" y1="60" x2="240" y2="60" class="pp"/><line x1="60" y1="180" x2="240" y2="180" class="pp dash"/>
+<line x1="60" y1="60" x2="150" y2="120" class="pa"/><line x1="240" y1="60" x2="150" y2="120" class="pa"/><line x1="60" y1="180" x2="150" y2="120" class="pa"/><line x1="240" y1="180" x2="150" y2="120" class="pa thin"/>
+<circle cx="60" cy="60" r="20" class="p"/><circle cx="240" cy="60" r="20" class="p"/><circle cx="60" cy="180" r="20" class="p"/><circle cx="240" cy="180" r="20" class="p"/><circle cx="150" cy="120" r="26" class="a"/><text x="150" y="128">AI</text></g></svg><p>追問與確認仍回到 AI</p></div>
+<div class="sarr">→</div>
+<div class="stg hub"><h3>③ 預設管道</h3><svg viewBox="0 0 300 220"><g class="net">
+<line x1="60" y1="60" x2="240" y2="60" class="pp dash"/>
+<line x1="60" y1="60" x2="150" y2="120" class="pa bold"/><line x1="240" y1="60" x2="150" y2="120" class="pa bold"/><line x1="60" y1="180" x2="150" y2="120" class="pa bold"/><line x1="240" y1="180" x2="150" y2="120" class="pa bold"/>
+<circle cx="60" cy="60" r="20" class="p"/><circle cx="240" cy="60" r="20" class="p"/><circle cx="60" cy="180" r="20" class="p"/><circle cx="240" cy="180" r="20" class="p"/><circle cx="150" cy="120" r="32" class="a"/><text x="150" y="128">AI</text></g></svg><p>遇事先找 AI 成為慣例</p></div>
 </div>
-<ul class="bul">
-<li>誰以為安排已經確認？</li>
-<li>出現落差時，誰重查、重新分工，並確認有人接手？</li>
-</ul>
-<aside class="notes">講者提示｜別預設中心化一定造成混亂。例行工作可能順利；發現落差後也可能及早修復。</aside>
+<p class="small">示意圖，不是社團實測。綠線＝人↔人，橘線＝經過 AI；虛線＝連線變弱。要看同一件事第二、第三輪找誰。</p>
+<aside class="notes">講者提示｜候選機制：個人反覆選擇低摩擦的聯絡方式，逐漸改變整個團隊的溝通路徑。AI 收信多不等於有中介地位。</aside>
+</section>
+
+<section class="slide" data-title="定案錯覺與修補">
+<div class="kicker">構念 2＋3｜定案錯覺 Settlement illusion → 修補工作 Repair work</div>
+<h2>「AI 回了」被當成「事情定了」，落差最後由人修補</h2>
+<div class="ladder">
+<div class="rung r1"><b>AI 已回覆</b><small>有一封像樣的回信</small></div><div class="gapx">≠</div>
+<div class="rung r2"><b>真人已接手</b><small>有人認領</small></div><div class="gapx">≠</div>
+<div class="rung r3"><b>已核准</b><small>負責人確認</small></div><div class="gapx">≠</div>
+<div class="rung r4"><b>現場可執行</b><small>人、資源、進度對得上</small></div>
+</div>
+<div class="illu"><span class="brace">定案錯覺：把最左邊誤認成最右邊</span></div>
+<div class="repair"><b>修補工作</b>　誰先察覺落差？ → 誰找人逐一核對？ → 誰重新分工？ → 責任最後落在誰？</div>
+<aside class="notes">講者提示｜對應 Suchman：計畫是行動的參考，不是現場本身。不要預設一定出事；也納入順利執行、提早攔下的案例。</aside>
+</section>
+
+<section class="slide" data-title="擬人化：為什麼交得出去">
+<div class="kicker">解釋機制｜擬人化 Anthropomorphism</div>
+<h2>AI 有名字、有人格，看起來像一個可以託付的「人」</h2>
+<div class="chain">
+<div class="ch"><span class="ico">名</span><b>具名、人格化</b><small>腦腦、財務腦、瑪瑙<br>各有名字與分工</small></div>
+<div class="carr">→</div>
+<div class="ch"><span class="ico">託</span><b>看似可託付</b><small>像同事一樣<br>可以「拜託」</small></div>
+<div class="carr">→</div>
+<div class="ch accent"><span class="ico">交</span><b>交出信任與責任</b><small>把「找誰」「定了沒」<br>一起交給它</small></div>
+</div>
+<p class="take">待檢驗的命題：擬人化程度越高，越容易出現掮客化與定案錯覺。（參考 Epley、Waytz 與 Cacioppo，2007）</p>
+<aside class="notes">講者提示｜這條線把舊方向（共用 AI 人格「瑪瑙」）併進新框架。命題是要從資料檢視的，不是結論。</aside>
+</section>
+
+<section class="slide" data-title="理論系譜">
+<div class="kicker">理論系譜｜站在誰的肩膀上</div>
+<h2>四條成熟理論，匯成代理掮客理論</h2>
+<svg class="dia lineage" viewBox="0 0 1120 420" role="img" aria-label="Burt、Wegner、Schmidt與Bannon、Suchman、Epley等人的理論匯入代理掮客理論">
+<defs><marker id="ar5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6f6b"/></marker></defs>
+<g class="src"><rect x="10" y="10" width="380" height="70" rx="10"/><text x="200" y="40">Burt（1992）結構洞／掮客</text><text x="200" y="66" class="s">誰位在中間 → AI 成為掮客</text></g>
+<g class="src"><rect x="10" y="94" width="380" height="70" rx="10"/><text x="200" y="124">Wegner（1987）交互記憶</text><text x="200" y="150" class="s">記得「問 AI」取代記得誰懂什麼</text></g>
+<g class="src"><rect x="10" y="178" width="380" height="70" rx="10"/><text x="200" y="208">Schmidt 與 Bannon（1992）協調工作</text><text x="200" y="234" class="s">對齊分工、處理例外 → 修補工作</text></g>
+<g class="src"><rect x="10" y="262" width="380" height="70" rx="10"/><text x="200" y="292">Suchman（1987/2007）計畫與情境行動</text><text x="200" y="318" class="s">計畫 ≠ 現場 → 定案錯覺</text></g>
+<g class="src alt"><rect x="10" y="346" width="380" height="70" rx="10"/><text x="200" y="376">Epley 等（2007）擬人化</text><text x="200" y="402" class="s">為什麼願意託付</text></g>
+<line x1="394" y1="45" x2="600" y2="190" class="edge" marker-end="url(#ar5)"/><line x1="394" y1="129" x2="600" y2="200" class="edge" marker-end="url(#ar5)"/><line x1="394" y1="213" x2="600" y2="210" class="edge" marker-end="url(#ar5)"/><line x1="394" y1="297" x2="600" y2="220" class="edge" marker-end="url(#ar5)"/><line x1="394" y1="381" x2="600" y2="230" class="edge" marker-end="url(#ar5)"/>
+<g class="node box"><rect x="606" y="140" width="250" height="140" rx="16"/><text x="731" y="200">代理掮客理論</text><text x="731" y="232" class="s">Agentic Brokerage</text><text x="731" y="256" class="s">Theory（草擬）</text></g>
+<line x1="860" y1="210" x2="900" y2="210" class="edge" marker-end="url(#ar5)"/>
+<g class="new"><rect x="906" y="90" width="204" height="240" rx="12"/><text x="1008" y="125" class="h">新在哪裡</text><text x="1008" y="165">掮客是 AI，</text><text x="1008" y="193">不是人</text><text x="1008" y="235">交出的是</text><text x="1008" y="263">「判斷」</text><text x="1008" y="303">不只是任務</text></g>
+</svg>
+<aside class="notes">講者提示｜系譜中的經典理論只列作者與年份，詳細書目待補。新意宣稱限於目前查到的文獻。</aside>
 </section>
 <!-- 8 -->
 <section class="slide" data-title="文獻已經看到什麼">
@@ -287,43 +427,50 @@ nav span{white-space:nowrap}
 <p class="small">逐篇方法、發現與限制見附錄。分級反映出版場域，不代表個別研究的證據強度。</p>
 <aside class="notes">講者提示｜不要把個案、預印本、理論文章當成同等證據。Soda 是重要反例：它量到人的數位協作，沒有辨識哪些互動經 AI 代傳。</aside>
 </section>
-<!-- 9 -->
-<section class="slide" data-title="研究缺口">
-<div class="kicker">研究缺口</div>
-<h2>還缺的是：同一件事從頭到尾怎麼走</h2>
-<div class="cards three gap">
-<div class="card"><h3>從一次到慣例</h3><p>尚未找到直接追蹤共用組織信箱中，反覆代傳何時成為預設的田野研究。</p></div>
-<div class="card"><h3>從安排到執行</h3><p>AI 產出怎麼變成「可照做的指示」？哪一段仍需要人核對？</p></div>
-<div class="card"><h3>從問題到修復</h3><p>人如何發現落差、拉回當事人重新協調？也納入不需修復的反例。</p></div>
-</div>
-<p class="small">缺口限於目前查到的文獻；多 AI 共用信箱是研究場域，不單憑配置宣稱理論創新。</p>
-<aside class="notes">講者提示｜焦點是溝通路徑如何影響共同確認與執行，而不是 AI 有多少人格。</aside>
-</section>
-<!-- 10 -->
-<section class="slide rq" data-title="研究問題（草擬）">
+
+<section class="slide" data-title="研究問題對應模型（草擬）">
 <div class="kicker">研究問題｜草擬，想請老師一起修</div>
-<h2>兩個研究問題</h2>
-<div class="rqs">
-<div class="rqc"><span class="tag">RQ1｜溝通路徑</span><p>社團成員遇到社務時，<b>在什麼情況下先問 AI、請 AI 代傳</b>？代傳之後，是回到人與人直接協調，還是每一輪都繞經 AI？</p></div>
-<div class="rqc"><span class="tag">RQ2｜安排與現場</span><p>當 AI 提出的安排和現場條件對不上時，<b>誰以為已確認、誰察覺落差、誰重查並重新分工</b>？</p></div>
-</div>
-<p class="lens">理論視角：情境行動（Suchman）——計畫是行動的參考，不是現場本身｜協調工作（Schmidt 與 Bannon）</p>
-<aside class="notes">講者提示｜這是從簡報兩條主線改寫的草擬版。請老師判斷：兩題都做，還是先做一題（RQ2 可先作事件比較）？</aside>
+<h2>三個研究問題，各對應模型的一段</h2>
+<div class="rqmap">
+<div class="rqbar"><span class="b1">擬人化 → 交出判斷</span><span class="b2">掮客化過程</span><span class="b3">定案錯覺</span><span class="b4">修補工作</span></div>
+<div class="rqs3">
+<div class="rqc c-a"><span class="tag">RQ1｜掮客化</span><p>成員<b>在什麼情況下</b>把「該找誰」交給 AI？代傳後是回到人與人直接協調，還是<b>逐漸以 AI 為預設管道</b>？</p></div>
+<div class="rqc c-b"><span class="tag">RQ2｜定案錯覺</span><p>AI 的回覆<b>何時被當成已確認的安排</b>？擬人化線索在其中扮演什麼角色？</p></div>
+<div class="rqc c-c"><span class="tag">RQ3｜修補與責任</span><p>安排和現場對不上時，<b>誰察覺、誰重查、誰重新分工</b>？責任最後落在誰身上？</p></div>
+</div></div>
+<aside class="notes">講者提示｜RQ1、RQ2 由原本兩條主線改寫；RQ3 是把主線 B 的「誰接手」獨立出來。請老師判斷要全做還是先做一題。</aside>
 </section>
-<!-- 11 -->
-<section class="slide" data-title="研究方法流程">
-<div class="kicker">研究設計｜解釋型序列混合研究</div>
-<h2>先用問卷描出模式，再用訪談重建事件</h2>
-<div class="mflow">
-<div class="fstep"><span>01</span><h3>全體邀請問卷</h3><p>符合資格的成員（約 38 位）<br>回想最近一次社務</p></div>
-<div class="farr">→</div>
-<div class="fstep"><span>02</span><h3>按結果挑人訪談</h3><p>重建事件時間線<br>盡量訪同一事件兩端</p></div>
-<div class="farr">→</div>
-<div class="fstep"><span>03</span><h3>合併解讀</h3><p>問卷模式＋訪談重建<br>放進同一張表比對</p></div>
+
+<section class="slide" data-title="研究方法流程圖">
+<div class="kicker">研究設計｜解釋型序列混合研究＋紮根式編碼</div>
+<h2>先用問卷找模式，再用訪談編碼長出過程模型</h2>
+<div class="method">
+<div class="ph p1"><span class="pn">Phase 1</span><h3>全體邀請問卷</h3><ul><li>18 題｜約 38 位</li><li>回想 4 週內最近一次社務</li><li>描述性分析</li></ul></div>
+<div class="marr">→<small>依結果挑人</small></div>
+<div class="ph p2"><span class="pn">Phase 2</span><h3>按結果挑人訪談</h3><ul><li>不同路徑的人</li><li>重建事件時間線</li><li>盡量訪同事件兩端</li></ul>
+<div class="opt">＋郵件紀錄對照<small>僅在通過倫理審查並取得同意後</small></div></div>
+<div class="marr">→</div>
+<div class="ph p3"><span class="pn">Phase 3</span><h3>編碼歸納</h3><ol><li>開放編碼</li><li>主軸編碼</li><li>選擇編碼</li></ol><span class="flag">建議調整，待老師意見</span></div>
+<div class="marr">→</div>
+<div class="ph out"><span class="pn">產出</span><h3>代理掮客<br>過程模型</h3></div>
 </div>
-<div class="unit"><b>分析單位</b>：一個社務事件　<b>郵件紀錄</b>：只在取得所需審查與同意後，才用獲准郵件對照</div>
-<p class="small">方法依據｜Fetters、Curry 與 Creswell（2013），Health Services Research</p>
-<aside class="notes">講者提示｜記錄兩種資料不一致之處。自陳不是客觀網絡資料；小樣本、單一社團不作普遍因果推論。</aside>
+<div class="unitbar"><b>分析單位：一個社務事件</b><span>問卷模式 × 訪談重建，放進同一張表比對；記錄不一致之處</span></div>
+<p class="small">方法依據｜Fetters、Curry 與 Creswell（2013），Health Services Research。紮根式編碼是本版新增的建議，原設計為合併解讀。</p>
+<aside class="notes">講者提示｜自陳不是客觀網絡資料；單一社團不作統計推論。</aside>
+</section>
+
+<section class="slide" data-title="時程與 IRB 相依">
+<div class="kicker">下一步｜每一步都卡在前一步</div>
+<h2>IRB 通過前，不招募、不發問卷、不讀郵件</h2>
+<div class="tline">
+<div class="tl done"><span>1</span><b>今天</b><small>老師意見：定位、RQ、資料</small></div>
+<div class="tl"><span>2</span><b>修訂工具</b><small>問卷 v0.3、訪談大綱</small></div>
+<div class="tl gate"><span>3</span><b>IRB 送審</b><small>需校內教研人員擔任主持人</small></div>
+<div class="tl"><span>4</span><b>Phase 1</b><small>招募與問卷（非幹部身分邀請）</small></div>
+<div class="tl"><span>5</span><b>Phase 2–3</b><small>訪談、（獲准）郵件、編碼</small></div>
+</div>
+<p class="small">時程日期待與老師討論後訂定。</p>
+<aside class="notes">講者提示｜請老師一起訂下一步期限。</aside>
 </section>
 <!-- 12 -->
 <section class="slide" data-title="問卷設計">
@@ -341,24 +488,6 @@ nav span{white-space:nowrap}
 <p class="small">只做描述性分析：分開記錄受邀數、有效回收數與每題適用分母；不以顯著性檢定或回憶問卷宣稱因果。</p>
 <aside class="notes">講者提示｜主要比較：知道且能直聯者中先問 AI 的比例；AI 介入後是否轉回直接聯絡；看到 AI 安排者中不經人確認就照做的比例。</aside>
 </section>
-<!-- 13 -->
-<section class="slide" data-title="訪談：挑誰、問什麼">
-<div class="kicker">從問卷到訪談</div>
-<h2>訪談挑不同路徑的人，逐步重建時間線</h2>
-<div class="two-col">
-<div><h3>挑誰</h3><ul class="bul">
-<li>反覆透過 AI 的人／牽線後改直聯的人</li>
-<li>被 AI 聯絡的收件人</li>
-<li>發現落差、召集核對的人</li>
-<li>也保留順利的案例與相反解釋</li></ul></div>
-<div><h3>問什麼</h3><ul class="bul">
-<li>當時手上有哪些資訊？</li>
-<li>後來發現哪裡不符？</li>
-<li>誰找人、核對、更新安排、確認接手？</li>
-<li>不知道的部分就標「未知」</li></ul></div>
-</div>
-<aside class="notes">講者提示｜例：同一封信，請託者認為只是轉達，收件者可能以為是正式指示——所以要訪同一事件的兩端。</aside>
-</section>
 <!-- 14 -->
 <section class="slide" data-title="倫理與研究者角色">
 <div class="kicker">倫理與研究者角色</div>
@@ -372,43 +501,44 @@ nav span{white-space:nowrap}
 </ul>
 <aside class="notes">講者提示｜正式招募與發放前先確認研究倫理與同意程序，並用虛構案例測試跳題。</aside>
 </section>
-<!-- 15 -->
+
 <section class="slide" data-title="預期貢獻">
 <div class="kicker">預期貢獻</div>
-<h2>把效率、人際協調與修復成本分開看</h2>
+<h2>理論、概念、設計三層貢獻</h2>
 <div class="cards three">
-<div class="card"><h3>經驗</h3><p>用真實社務辨認三種走法：牽線後直接談、後續都依賴 AI、碰到落差由人接手。</p></div>
-<div class="card"><h3>概念</h3><p>區分溝通集中、決策權與現場控制；不能用寄信量代替。</p></div>
+<div class="card"><h3>理論</h3><p>提出代理掮客理論（草擬）：AI 作為組織中介者的過程模型。</p></div>
+<div class="card"><h3>概念</h3><p>命名「定案錯覺」；區分溝通集中、決策權與現場控制，不能用寄信量代替。</p></div>
 <div class="card"><h3>設計</h3><p>何時適合 AI 代傳、何時拉回當事人；如何標明「待確認／已核准／已接手」。</p></div>
 </div>
 <p class="take">不是先證明 AI 讓人疏遠，而是找出哪些條件讓它促進合作，哪些條件把查核與修復留給真人。</p>
 <aside class="notes">講者提示｜價值是把看不到的維護工作變成可觀察、可討論的對象。</aside>
 </section>
-<!-- 16 -->
+
 <section class="slide" data-title="已知限制">
 <div class="kicker">我已經想到的限制</div>
-<h2>先把限制攤開，請老師幫我判斷哪些最致命</h2>
+<h2>先把限制攤開，請老師判斷哪些最致命</h2>
 <ul class="bul big">
-<li><b>單一社團、約 38 人</b>：只能描述，不能推論</li>
-<li><b>每人回憶一件事</b>：能不能回答「變成慣例」？</li>
+<li><b>單一個案</b>：追求分析性推論（analytic generalization），不是統計推論</li>
+<li><b>約 38 人、每人回憶一件事</b>：能不能回答「變成慣例」？</li>
 <li><b>沒有基準線</b>：AI 進來之前大家怎麼協調？</li>
-<li><b>自陳資料</b>：不是客觀網絡資料；要不要改以郵件紀錄為主？</li>
+<li><b>自陳資料</b>：不是客觀網絡資料；要不要以獲准郵件紀錄補強？</li>
+<li><b>「組織」的宣稱</b>：學生社團能推到多遠？</li>
 </ul>
-<aside class="notes">講者提示｜這些是預期老師會追問的點，主動提出比被問到好。</aside>
+<aside class="notes">講者提示｜主動提出比被問到好。</aside>
 </section>
-<!-- 17 -->
+
 <section class="slide decide" data-title="請老師給建議">
 <div class="kicker">請老師給建議</div>
-<h2>今天想定下的三件事</h2>
-<div class="asks">
-<div class="ask"><span class="n">1</span><div><b>收斂成哪一個研究問題？</b><small>RQ1 溝通路徑、RQ2 安排與現場：一起做，還是先做一條？</small></div></div>
-<div class="ask"><span class="n">2</span><div><b>資料以什麼為主？</b><small>問卷當主資料，還是只做篩選、改以訪談或（獲准的）郵件紀錄為主？</small></div></div>
-<div class="ask"><span class="n">3</span><div><b>IRB 與時程</b><small>招募、同意、既有郵件的範圍怎麼定？老師是否願意擔任主持人？下一步期限？</small></div></div>
+<h2>今天想定下的四件事</h2>
+<div class="asks four">
+<div class="ask"><span class="n">1</span><div><b>生成理論的定位可行嗎？</b><small>題目用「組織」、理論叫代理掮客理論，會不會太大？</small></div></div>
+<div class="ask"><span class="n">2</span><div><b>RQ 收斂到哪裡？</b><small>RQ1 掮客化／RQ2 定案錯覺／RQ3 修補：全做或先做一條？</small></div></div>
+<div class="ask"><span class="n">3</span><div><b>資料以什麼為主？</b><small>問卷當主資料或篩選？訪談＋紮根式編碼是否合適？</small></div></div>
+<div class="ask"><span class="n">4</span><div><b>IRB 與時程</b><small>招募、同意、郵件範圍怎麼定？老師是否願意擔任主持人？</small></div></div>
 </div>
 <p class="foot">謝謝老師｜逐篇文獻見附錄（右下選單可直接跳頁）</p>
-<aside class="notes">講者提示｜最後幾分鐘約定下一步與期限。</aside>
 </section>
-<!-- appendix divider -->
+
 <section class="slide divider" data-title="附錄">
 <div class="kicker">附錄</div>
 <h2>逐篇文獻與出版等級，備老師追問</h2>
