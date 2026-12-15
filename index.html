@@ -1,7 +1,432 @@
-<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 溝通樞紐的浮現｜研究構想</title><style>
-:root{--bg:#f3f5f2;--ink:#132b27;--muted:#3c5852;--accent:#086452;--line:#cedbd3;--paper:#fff;--lime:#d9f4aa}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:clamp(17px,2vw,26px)/1.55 system-ui,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}main{max-width:1240px;margin:auto;padding:40px max(24px,5vw) 105px}.slide{min-height:68vh;display:flex;flex-direction:column;justify-content:center;padding:30px 0}.js .slide:not(.active){display:none}.cover h1{font-size:clamp(46px,8vw,100px);letter-spacing:-.06em}.kicker{color:var(--accent);font-weight:760;letter-spacing:.13em;font-size:.75em}h1,h2{font-size:clamp(34px,5.3vw,67px);line-height:1.13;margin:.26em 0 .48em;letter-spacing:-.04em;text-wrap:balance}h3{font-size:1.14em;line-height:1.2;margin:.35em 0}p{margin:.6em 0}b{font-weight:780}.lead{font-size:1.35em;margin:0;color:var(--muted)}.english,.sub{color:var(--muted);font-size:.8em}.grid{display:grid;gap:16px}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}article{background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:10px;padding:19px 22px;font-size:.83em}small{display:block;color:var(--muted);line-height:1.45}.strip{background:#e1ece6;border-left:4px solid var(--accent);padding:12px 16px;border-radius:4px;font-size:.82em;margin-top:22px}.path{font-weight:760;padding:8px 0;font-size:1.16em}.accent{color:var(--accent)}.tag{font-size:.73em;color:var(--accent);background:#e7f3ee;padding:4px 8px;border-radius:4px;font-weight:750}a{color:#065443;text-underline-offset:.18em}a:hover{text-decoration-thickness:3px}.questions{margin:.2em 0;padding-left:1.45em}.questions li{padding:.36em 0}.notes{display:none;color:var(--muted);font-size:.76em;border:1px dashed var(--line);padding:8px 12px;margin-top:12px}.show-notes .notes{display:block}nav{display:none}.js nav{position:fixed;inset:auto 0 0;display:flex;align-items:center;justify-content:center;gap:10px;padding:12px 12px max(12px,env(safe-area-inset-bottom));background:#132b27;color:#fff;z-index:2;font-size:15px}button{font:inherit;background:#284640;border:1px solid #6c8981;border-radius:6px;color:#fff;padding:8px 11px;cursor:pointer}button:disabled{opacity:.45;cursor:default}button:focus-visible,a:focus-visible{outline:3px solid #29a383;outline-offset:3px}.progress{height:4px;background:var(--lime);position:fixed;bottom:0;left:0;z-index:3}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(max-width:680px){.two,.three{grid-template-columns:1fr}.slide{min-height:0;padding:12px 0}.cover{min-height:68vh}main{padding-top:22px}h2 br{display:none}article{font-size:1em}.strip{font-size:.92em}}@media print{@page{size:A4 landscape;margin:14mm}body{background:white;font-size:16pt}main{max-width:none;margin:0;padding:0}.js .slide:not(.active),.slide{display:flex;min-height:155mm;padding:0;break-after:page}.slide:last-child{break-after:auto}.js nav,.progress,.notes{display:none!important}.two{grid-template-columns:repeat(2,1fr)}.three{grid-template-columns:repeat(3,1fr)}h2{font-size:34pt}.cover h1{font-size:54pt}a{color:var(--ink)}}
-.matrix{gap:12px}.matrix article{padding:12px 17px}.matrix article h3{font-size:1em;color:var(--accent)}.matrix article p{margin:.35em 0;font-size:.91em}.source{font-size:.73em;margin:.7em 0 0}#s1 .sub::after{content:"　｜　出版來源標註版"}@media(max-width:680px){.matrix article p{font-size:1em}}select{max-width:min(27vw,200px);width:155px;background:#284640;color:white;padding:8px 5px;border:1px solid #6c8981;border-radius:6px;font:inherit}nav{flex-wrap:wrap}@media(max-width:680px){nav{gap:5px!important}nav button{padding:7px 8px}main{padding-bottom:130px}} .venue{font-size:.65em;background:#e1ece6;padding:7px 12px;margin:0 0 12px;border-radius:5px;color:var(--muted);overflow-wrap:anywhere}.venue a{font-weight:720}</style><body><main><section class="slide cover" id="s1" aria-label="第 1 頁"><div class="kicker">研究構想</div><h1 id="t1" tabindex="-1">AI 溝通樞紐的浮現</h1><p class='lead'>學生組織共用信箱中的求助、<br>委託轉達與現場協調</p><p class='english'>The Emergence of AI Communication Hubs</p><p class='sub'>何則文　｜　與侯宗佑老師討論　｜　2026.12.15</p><aside class="notes">講者提示｜這是研究構想與文獻整理，題目暫定，還沒有分析社團原信。</aside></section><section class="slide" id="s2" aria-label="第 2 頁"><div class="kicker">會議路線</div><h2 tabindex="-1">研究構想先講，逐篇文獻備查</h2><div class="grid three"><article><h3>現象與機制</h3><p>先問、再代傳；安排與現場不符時，人如何核對和接手。</p></article><article><h3>證據與缺口</h3><p>SeeSawBot、Qadri、O’Hara 說明三個環節；Soda 提供反向證據。</p></article><article><h3>可行做法</h3><p>全體受邀問卷 → 依結果對照訪談 → 合併解讀。</p></article></div><p class="strip">會議主線可用約 8 分鐘，逐篇證據可用底部章節選單直接跳看。</p><aside class="notes">講者提示｜可跳過細讀頁；按索引從主線回到文獻。</aside></section><section class="slide" id="s3" aria-label="第 3 頁"><div class="kicker">文獻指引　｜　出版來源與等級</div><h2>會議、期刊和預印本要分開看</h2><div class="grid three"><article><h3>ACM 會議</h3><p>SeeSawBot、Song：CHI <b>A*</b>。Hou：ITiCSE <b>B</b>。</p><a href="https://portal.core.edu.au/conf-ranks/?by=for&page=1&search=4608&sort=arank&source=ICORE2026">ICORE 2026 分級</a></article><article><h3>期刊</h3><p>每頁標完整刊名。Q1／Q2 採 SCImago 2025 的指定學科類別。Springer 的 CSCW 期刊與 ACM 的 CSCW 會議並非同一刊物。</p></article><article><h3>預印本／工作論文</h3><p>arXiv 和 CeDEx 不是期刊，不標 Q 或 A。書章也不套用期刊分區。</p></article></div><p class="strip">分級反映出版場域，不代表個別研究的證據強度。最直接的證據，仍要看方法、資料與本研究的關聯。</p><aside class="notes">講者提示｜這是現在可核實的榜單年份，並非每篇論文出版當年的排名。</aside></section><section class="slide" id="s4" aria-label="第 4 頁"><div class="kicker">01　社團觀察</div><h2 id="t2" tabindex="-1">事情有人處理。<br>人還會彼此聯絡嗎？</h2><div class='grid three'><article><b>01 直接問 AI</b><p>想確認時間、流程或分工，先寄信給社團信箱。</p></article><article><b>02 請 AI 代問</b><p>知道當事人是誰，也請 AI 幫忙確認或轉達。</p></article><article><b>03 直接採納</b><p>有時會把 AI 回覆中的安排理解為可以照做。</p></article></div><p class='strip'>場域：學生組織共用信箱；腦腦、財務腦與瑪瑙分工。以上是初步觀察，不是分析結果。</p><aside class="notes">講者提示｜說清楚：研究主角是人與人之間的合作，不是 AI 的人格或回答品質。</aside></section><section class="slide" id="s5" aria-label="第 5 頁"><div class="kicker">02　可能的機制</div><h2 id="t3" tabindex="-1">從一通代傳，到團隊的預設路線</h2><div class='grid two'><article><span class='tag'>牽線</span><div class='path'>成員 A → AI → 成員 B</div><div class='path accent'>後續：A ↔ B</div><p>AI 讓人接上線，之後由成員直接協調。</p></article><article><span class='tag'>持續中轉</span><div class='path'>成員 A → AI → 成員 B</div><div class='path accent'>後續：A ↔ AI ↔ B</div><p>下一輪追問、確認或異議仍回到 AI。</p></article></div><p class='strip'>候選機制：個人反覆選擇低摩擦的聯絡方式，逐漸改變整個團隊的溝通路徑。</p><aside class="notes">講者提示｜AI 收信多，不等於有中介地位。觀察同一件事的第二、第三輪。圖示為概念，不是社團實測。</aside></section><section class="slide" id="s6" aria-label="第 6 頁"><div class="kicker">初步觀察　｜　尚未分析社團原信</div><h2 tabindex="-1">AI 的安排看起來可行，現場卻可能不同</h2><div class="grid three"><article><h3>01　出現疑慮</h3><p>你在辦活動時察覺：AI 安排的工作可能和現場的人、資源或進度對不上。</p></article><article><h3>02　人召開會議</h3><p>你趕緊找真人開會，逐一跟當事人核對，而不是讓大家直接照 AI 的安排做。</p></article><article><h3>03　留給研究核對</h3><p>哪一項不符？誰先察覺？誰在核對後承接？最後改了什麼？不要先假定已發生事故。</p></article></div><p class="strip">研究不只追訊息經過誰，也追團隊怎麼把一個看似完整的安排，修成現場能執行的版本。</p><aside class="notes">講者提示｜這是研究者本人提供的回憶，只用於說明動機；是否有人採信、最後如何收尾，還待證據。</aside></section><section class="slide" id="s7" aria-label="第 7 頁"><div class="kicker">兩條相連的主線</div><h2 tabindex="-1">從溝通中介，到現場協調與修復</h2><div class="grid two"><article><h3>A　溝通路徑</h3><p>遇事先找誰？請 AI 代問後，是回到人與人直接協調，還是每一輪都繞經 AI？</p></article><article><h3>B　安排與現場</h3><p>AI 的安排有沒有和現場條件對上？誰以為已確認？遇到落差時，誰重查、重分工並確認接手？</p></article></div><p class="strip">已回覆 ≠ 真人已接手　｜　有排程 ≠ 已核准　｜　已核准 ≠ 現場可執行</p><aside class="notes">講者提示｜別預設中心化一定造成混亂。例行工作可能順利；發現落差後也可能及早修復。</aside></section><section class="slide" id="s8" aria-label="第 8 頁"><div class="kicker">文獻 03　Yihe Wang 等（2026）　｜　CHI｜八週實地部署</div><h2 tabindex="-1">知道要找誰，仍請 AI 代傳</h2><p class="venue"><strong>Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems</strong><br>ACM 會議論文　·　<a href="https://portal.core.edu.au/conf-ranks/?by=for&page=1&search=4608&sort=arank&source=ICORE2026">ICORE 2026：A*</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>在大學課程導入 SeeSawBot，涵蓋 18 組、105 位同意參與者；以雙週反思問卷與事後訪談研究 Slack 私訊與群組互動。</p></article><article><h3>研究發現</h3><p>圖 6 匿名改寫了一個真實案例：學生請 AI 私訊提醒組員，不透露自己；有受訪者說，直接催促怕顯得強勢。</p></article><article><h3>作者結論</h3><p>作者將 AI 視為跨越私下與公開空間的中介；它能承擔部分提醒與問責的情緒勞動；研究也記錄了共同玩 bot 的連結經驗，以及容易迎合或被操弄的風險。</p></article><article><h3>與本研究的關係</h3><p>直接對應「本可找人卻請 AI 代傳」。沒有量化直聯是否長期減少，也沒有檢驗全隊是否以 AI 為中心。</p></article></div><p class="source"><a href="https://doi.org/10.1145/3772318.3791880">閱讀原文｜§7.2.3、圖 6、§9</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide" id="s9" aria-label="第 9 頁"><div class="kicker">Qadri 等（2026）｜實地質性研究・預印本</div><h2 tabindex="-1">AI 回覆了，不一定有人真的接手</h2><p class="venue"><strong>arXiv:2609.29901</strong><br>預印本；本次未核實正式同儕審查版本　·　不分級</p><div class="grid two matrix"><article><h3>研究方法</h3><p>科技公司在 20 多個團隊部署 Team Agent 五個月，並以訪談探問人怎麼把它放進日常工作。</p></article><article><h3>研究發現</h3><p>一名受訪者描述 AI 主動回覆讓其他人以為有人處理；也有人因為感到被監看而另找沒有 AI 的空間。</p></article><article><h3>作者結論</h3><p>AI 主動介入會碰上團隊原有的默契，促使人重新協商角色、信任與行動權。</p></article><article><h3>與本研究的關係</h3><p>比較「已回覆」「真人已接手」「已完成」。旁觀者效應是受訪者的說法，不是研究驗證的普遍效果。</p></article></div><p class="source"><a href="https://arxiv.org/html/2609.29901v1">閱讀原文｜§3.2–3.3、§4.3.3</a></p><aside class="notes">講者提示｜這頁留給細讀，也可直接用來回答老師追問。</aside></section><section class="slide" id="s10" aria-label="第 10 頁"><div class="kicker">O’Hara、Massimi 與 Khan（2026）｜CSCW 期刊・組織田野</div><h2 tabindex="-1">進了正式管道，還需要人查核</h2><p class="venue"><strong>Computer Supported Cooperative Work (CSCW): The Journal of Collaborative Computing and Work Practices</strong><br>Springer 期刊論文　·　<a href="https://www.scimagojr.com/journalsearch.php?q=24304&amp;tip=sid">SCImago 2025 Q2｜Computer Science (miscellaneous)</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>在企業實地研究嵌入 Slack 和工作系統的 Plaito。透過訪談與工作例子，重建 AI 輸出如何進入後續協作。</p></article><article><h3>研究發現</h3><p>會議摘要附在行事曆、可進入組織紀錄；有被視為正式紀錄的可能，也被當作需人工校訂的起點。</p></article><article><h3>作者結論</h3><p>作者把組織 AI 視為協作基礎設施；準確紀錄要靠 AI 產出與人的查核、修訂相互配合。</p></article><article><h3>與本研究的關係</h3><p>社團信箱的署名只能說明訊息從哪裡來，不能證明誰已核准或有人確認現況。</p></article></div><p class="source"><a href="https://link.springer.com/article/10.1007/s10606-026-09549-1">閱讀原文｜§3.3、會議摘要與紀錄</a></p><aside class="notes">講者提示｜這頁留給細讀，也可直接用來回答老師追問。</aside></section><section class="slide" id="s11" aria-label="第 11 頁"><div class="kicker">文獻 06　Soda、Iorio 與 Rizzo（2026）　｜　arXiv｜職場準實驗預印本</div><h2 tabindex="-1">反向證據：AI 使用後，人際協作也可能增加</h2><p class="venue"><strong>arXiv:2610.32461</strong><br>預印本；本次未核實正式同儕審查版本　·　不分級</p><div class="grid two matrix"><article><h3>研究方法</h3><p>12,040 名員工、13 個月的 Microsoft 365 行為資料，以 Copilot 分階段導入做準實驗，並以工具變數分析補強。</p></article><article><h3>研究發現</h3><p>研究估計協作時間增加、接觸對象變廣；既有強連結加強的跡象較不穩健，整體估計之一的區間跨零。</p></article><article><h3>作者結論</h3><p>作者認為 AI 不必然取代合作，也可能伴隨更多人際協作與網絡變化。</p></article><article><h3>與本研究的關係</h3><p>是重要反例。它量到人的數位協作，沒有辨識哪些互動經 AI 代傳，也不等於衡量感情。</p></article></div><p class="source"><a href="https://arxiv.org/html/2610.32461v1">閱讀原文｜§2、§3.2–3.3</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide" id="s12" aria-label="第 12 頁"><div class="kicker">CSCW 理論視角</div><h2 tabindex="-1">計畫是現場行動的參考，不是現場本身</h2><div class="grid two"><article><h3>情境行動｜Suchman</h3><p>計畫是人理解與處理現場情況的資源；真正怎麼做，仍要對照當下的條件。<br><a href="https://doi.org/10.1017/CBO9780511808418.008">Situated Actions</a>（Cambridge University Press 書章；不適用期刊分區）</p></article><article><h3>協調工作｜Schmidt 與 Bannon</h3><p>除了執行工作，團隊還得對齊分工、處理例外、更新狀態。逐一核對與重新協調，就可以用這個概念理解。<br><a href="https://doi.org/10.1007/BF00752449">Taking CSCW Seriously</a>（Springer CSCW 期刊理論文；<a href="https://www.scimagojr.com/journalsearch.php?q=24304&amp;tip=sid">SCImago 2025 Q2｜Computer Science (misc.)</a>）</p></article></div><p class="strip">兩篇是理論框架，不是 AI 造成社團混亂的實證。</p><aside class="notes">講者提示｜協調與修復常由人完成，但在只看 AI 回覆數或任務表時容易被忽略。</aside></section><section class="slide" id="s13" aria-label="第 13 頁"><div class="kicker">文獻綜合　｜　研究缺口</div><h2 tabindex="-1">有代傳、有責任錯覺，但仍少了同一事件的全程</h2><div class="grid three"><article><h3>從一次到慣例</h3><p>文獻看到 AI 提醒或代傳；本輪尚未找到直接追蹤共用組織信箱中，反覆代傳何時成為預設的田野研究。</p></article><article><h3>從安排到執行</h3><p>有研究指出 AI 回覆或產出可能被誤讀；我們要追它怎麼變成可照做的指示，以及哪一段仍需要人核對。</p></article><article><h3>從問題到修復</h3><p>要看人如何發現落差、拉回當事人重新協調，以及事情最後是否執行；也納入不需修復的反例。</p></article></div><p class="strip">多 AI 共用信箱是研究場域，不單憑配置宣稱理論創新；缺口限於目前查到的文獻。</p><aside class="notes">講者提示｜把焦點放在溝通路徑如何影響共同確認與執行，而不是 AI 多不多人格。</aside></section><section class="slide" id="s14" aria-label="第 14 頁"><div class="kicker">研究價值　｜　預期貢獻</div><h2 tabindex="-1">把效率、人際協調與修復成本分開看</h2><div class="grid three"><article><h3>經驗貢獻</h3><p>用真實社務辨認三種走法：AI 牽線後直接談、後續都依賴 AI，或碰到現場落差時由人接手。</p></article><article><h3>概念貢獻</h3><p>區分溝通集中、決策權與現場控制。它們可能落在不同人或不同入口，不能用寄信量代替。</p></article><article><h3>設計貢獻</h3><p>評估何時適合 AI 代傳，何時需拉回當事人，以及如何標明『待確認／已核准／已接手』。</p></article></div><p class="strip">不是先證明 AI 讓人疏遠，而是辨認哪些條件能讓它促進合作，哪些條件把查核與修復留給真人。</p><aside class="notes">講者提示｜價值是把看不到的維護工作變成可觀察、可討論的對象。</aside></section><section class="slide" id="s15" aria-label="第 15 頁"><div class="kicker">研究設計　｜　解釋型序列混合研究</div><h2 tabindex="-1">先描出模式，再重建事件</h2><div class="grid three"><article><h3>01　全體邀請問卷</h3><p>邀請所有符合條件且接觸過 AI 的社員；問最近一次社務事件，先找誰、是否代傳、下一輪找誰，有無把安排當定案。</p></article><article><h3>02　按結果挑人訪談</h3><p>納入反覆透過 AI 的人、牽線後改直聯的人、被 AI 聯絡的收件人，及發現落差或召集核對的人。盡量訪同事件兩端。</p></article><article><h3>03　合併解讀</h3><p>把問卷模式和訪談重建放在同一張表；若取得所需審查與同意，再用獲准郵件對照。記錄兩種資料不一致之處。</p></article></div><p class="source"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4097839/">方法依據｜Fetters、Curry 與 Creswell（2013）</a>　·　Health Services Research（方法論期刊文章；<a href='https://www.scimagojr.com/journalsearch.php?q=13408&amp;tip=sid'>SCImago 2025 Q1｜Health Policy</a>）</p><aside class="notes">講者提示｜問卷資料先報樣本數、回覆率與分布。參與自願；聯絡資料另收，不混入研究作答。</aside></section><section class="slide" id="s16" aria-label="第 16 頁"><div class="kicker">研究設計　｜　問卷到訪談</div><h2 tabindex="-1">不問『AI 有沒有搞亂』；問當時怎麼知道</h2><div class="grid three"><article><h3>問卷｜回想最近一次</h3><p>你當時知道負責人嗎？先找誰？有沒有請 AI 聯絡？你當時以為安排只是提案、已有人確認，還是已核准？</p></article><article><h3>訪談｜重建時間線</h3><p>逐步問：當時手上有哪些資訊？後來發現哪裡不符？是誰找人、逐一核對、更新安排並確認接手？</p></article><article><h3>比對｜呈現不同路徑</h3><p>納入順利執行、提前攔下問題、出現落差後才修正。不知道私訊或現場發生什麼，就標未知。</p></article></div><p class="strip">分析單位：一個社務事件。自陳不是客觀網絡資料；小樣本、單一社團不作普遍因果推論。</p><aside class="notes">講者提示｜例：同一封信，請託者認為只是轉達，收件者可能以為是正式指示。</aside></section><section class="slide" id="s17" aria-label="第 17 頁"><div class="kicker">與侯老師討論</div><h2 tabindex="-1">這次會議先定三個研究決策</h2><ol class="questions"><li>將「溝通中介」與「現場協調／修復」都放進主軸，還是後者先作事件比較？</li><li>哪些活動或社務流程有可比較的事件？問卷要怎麼挑訪談對象？</li><li>既有社團郵件、問卷、訪談的審查及同意範圍怎麼定？</li></ol><p class="strip">未讀取社團原信做研究分析。正式收案、招募與取用既有郵件等審查及同意範圍確認。</p><aside class="notes">講者提示｜時間有限可用底部索引跳頁；詳細逐篇文獻留給追問。</aside></section><section class="slide" id="s18" aria-label="第 18 頁"><div class="kicker">文獻 01　Hou 等（2025）　｜　ACM ITiCSE｜同儕審查會議論文</div><h2 tabindex="-1">同儕求助為什麼轉向 AI？</h2><p class="venue"><strong>Proceedings of the 30th ACM Conference on Innovation and Technology in Computer Science Education</strong><br>ACM 會議論文　·　<a href="https://portal.core.edu.au/conf-ranks/?by=for&page=1&search=4608&sort=arank&source=ICORE2026">ICORE 2026：B</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>訪談北美 7 所研究型大學的 17 名資訊相關科系大學生，採半結構訪談與主題分析。</p></article><article><h3>研究發現</h3><p>學生描述自己先問 AI；也有人在同學來求助時，把對方引向 AI，而不自己解答。</p></article><article><h3>作者結論</h3><p>作者認為，生成式 AI 正改變學習社群中的求助與互助慣例。</p></article><article><h3>與本研究的關係</h3><p>支持「直接問 AI」這一段，也提醒我們觀察幫助者的角色。不能用訪談推定社團互動變少的幅度或因果。</p></article></div><p class="source"><a href="https://arxiv.org/html/2504.09779v1">閱讀原文｜§3、§4.1</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide" id="s19" aria-label="第 19 頁"><div class="kicker">文獻 02　Chow 等（2026）　｜　arXiv｜情境實驗預印本</div><h2 tabindex="-1">可以把『想問』和『真的問』分開</h2><p class="venue"><strong>arXiv:2611.25269</strong><br>預印本；本次未核實正式同儕審查版本　·　不分級</p><div class="grid two matrix"><article><h3>研究方法</h3><p>248 名知識工作者閱讀假想工作情境；研究操弄是否用 AI、任務類型等條件，以模型比較求助意願。</p></article><article><h3>研究發現</h3><p>腦力激盪與校稿情境中，AI 組向同事求助的意願較低；查找資訊、尋求肯定的單獨差異不顯著。</p></article><article><h3>作者結論</h3><p>作者認為，求助意願的變化與任務種類、AI 使用是否對同事可見有關。</p></article><article><h3>與本研究的關係</h3><p>不能把「查資訊時更少找人」當成這篇已證明。社團案需要追實際聯絡，並區分共享信箱與共同可見的對話。</p></article></div><p class="source"><a href="https://arxiv.org/html/2611.25269v1">閱讀原文｜§3、§4.1–4.2</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide" id="s20" aria-label="第 20 頁"><div class="kicker">文獻 04　Endacott 與 Leonardi（2022）　｜　Human Communication Research｜比較式田野研究</div><h2 tabindex="-1">代寄也可能改變訊息怎麼被理解</h2><p class="venue"><strong>Human Communication Research</strong><br>Oxford University Press／ICA 期刊論文　·　<a href="https://www.scimagojr.com/journalsearch.php?q=14772&amp;tip=sid">SCImago 2025 Q1｜Communication</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>歸納比較兩種真實使用的 AI 排程工具，觀察工具代為溝通時，委託者與聯絡對象如何處理、形成印象。</p></article><article><h3>研究發現</h3><p>較自主的工具使用者較感到難以控制自己給人的印象；某些情況下，收訊者會把對 AI 的印象轉到委託者身上。</p></article><article><h3>作者結論</h3><p>作者指出，當 AI 可自主作溝通決定，人便不再完全掌控自己如何被呈現。</p></article><article><h3>與本研究的關係</h3><p>提示我們問：成員把 AI 的訊息聽成誰的意思？研究是個人排程代理，並非多角色共用社團信箱。</p></article></div><p class="source"><a href="https://doi.org/10.1093/hcr/hqac009">閱讀原文｜摘要與 Discussion</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide" id="s21" aria-label="第 21 頁"><div class="kicker">文獻 05　Nixon 等（2026）　｜　arXiv v2｜短時團隊實驗預印本</div><h2 tabindex="-1">任務還在做，人可能較少彼此接話</h2><p class="venue"><strong>arXiv:2607.27179 v2</strong><br>預印本；本次未核實正式同儕審查版本　·　不分級</p><div class="grid two matrix"><article><h3>研究方法</h3><p>33 組、75 名納入分析的學生；比較兩名學生加 AI 與三名學生組。在道德抉擇任務中分析文字對話與問卷。</p></article><article><h3>研究發現</h3><p>AI 組學生的參與、回應與社會影響指標較低，也自陳較低的歸屬與連結；內容新穎度未見顯著差異。</p></article><article><h3>作者結論</h3><p>作者認為有 AI 的團隊可能出現人際互動成本，但未能確定何時出現。</p></article><article><h3>與本研究的關係</h3><p>要分開量「事情做得怎樣」與「人怎樣互動」。實驗替換一名人類，不能等同原團隊新增 AI。</p></article></div><p class="source"><a href="https://arxiv.org/html/2607.27179v2">閱讀原文｜§3、§4.2</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide" id="s22" aria-label="第 22 頁"><div class="kicker">文獻 07　Suri、Gächter 與 Kube（2026）　｜　CeDEx｜規則遵從實驗工作論文</div><h2 tabindex="-1">照 AI 安排做，不等於 AI 已取得權威</h2><p class="venue"><strong>CeDEx Discussion Paper Series 2026-02</strong><br>University of Nottingham 工作論文　·　不分級</p><div class="grid two matrix"><article><h3>研究方法</h3><p>977 位美國線上參與者進行有金錢代價的等待任務；同一條規則分別標示由 ChatGPT 或真人設定。</p></article><article><h3>研究發現</h3><p>兩組遵從率接近：64.3% 與 63.9%。</p></article><article><h3>作者結論</h3><p>在這個任務，規則來源標示本身沒有明顯改變遵從。</p></article><article><h3>與本研究的關係</h3><p>社團案要區分信任 AI、以為幹部已核准，以及單純配合；不能從遵從直接推知正當授權。</p></article></div><p class="source"><a href="https://www.nottingham.ac.uk/cedex/documents/papers/cedex-discussion-paper-2026-02.pdf">閱讀原文｜摘要、實驗設計與結果</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide" id="s23" aria-label="第 23 頁"><div class="kicker">Laitinen、Laaksonen 與 Koivula（2021）｜JCMC・自然紀錄</div><h2 tabindex="-1">用整段互動，而非單封訊息，研究團隊</h2><p class="venue"><strong>Journal of Computer-Mediated Communication</strong><br>Oxford University Press／ICA 期刊論文　·　<a href="https://www.scimagojr.com/journalsearch.php?q=18232&amp;tip=sid">SCImago 2025 Q1｜Communication</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>從新聞團隊 45,940 則 Slack 訊息辨認 84 段 bot 相關互動，以質性內容分析結合互動歷程分析。</p></article><article><h3>研究發現</h3><p>在這些互動中，bot 的回應有時把對話帶向關係與情緒交流。</p></article><article><h3>作者結論</h3><p>作者認為團隊自行設定的社交 bot 有可能支持關係型溝通。</p></article><article><h3>與本研究的關係</h3><p>提供事件取樣方法與有利反例。不是導入前後比較，不能說全隊的閒聊因此增加。</p></article></div><p class="source"><a href="https://doi.org/10.1093/jcmc/zmab012">閱讀原文｜摘要、方法與結果</a></p><aside class="notes">講者提示｜這頁留給細讀，也可直接用來回答老師追問。</aside></section><section class="slide" id="s24" aria-label="第 24 頁"><div class="kicker">Einola、Khoreva 與 Tienari（2024 卷期）｜Human Relations・個案</div><h2 tabindex="-1">AI 也可能放大本來就有的張力</h2><p class="venue"><strong>Human Relations</strong><br>Sage／Tavistock 期刊論文；2023 線上、2024 卷期　·　<a href="https://www.scimagojr.com/journalsearch.php?q=27069&amp;tip=sid">SCImago 2025 Q1｜Social Sciences (miscellaneous)</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>質性個案研究，分析工作場所導入被命名為 Max 的擬人化自動化系統後，組織成員如何感受並回應。</p></article><article><h3>研究發現</h3><p>不同群體對同一個 Max 的感受不同；導入過程使原有的情緒和權力張力更明顯。</p></article><article><h3>作者結論</h3><p>作者主張，與技術互動可能放大組織中既有的集體情緒。</p></article><article><h3>與本研究的關係</h3><p>提醒我們不要把所有協調問題歸給 AI：原有分工、熟悉程度和權力關係也可能影響誰願意開口。</p></article></div><p class="source"><a href="https://doi.org/10.1177/00187267231206328">閱讀原文｜研究方法與分析</a></p><aside class="notes">講者提示｜這頁留給細讀，也可直接用來回答老師追問。</aside></section><section class="slide" id="s25" aria-label="第 25 頁"><div class="kicker">Song 等（2026）｜CHI・混合方法</div><h2 tabindex="-1">共用帳號，和共用組織入口，不是一回事</h2><p class="venue"><strong>Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems</strong><br>ACM 會議論文　·　<a href="https://portal.core.edu.au/conf-ranks/?by=for&page=1&search=4608&sort=arank&source=ICORE2026">ICORE 2026：A*</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>245 人問卷、36 人訪談，研究人如何共用 LLM 訂閱帳號，以及由此形成的共同使用慣例。</p></article><article><h3>研究發現</h3><p>使用者知道其他人可能看到紀錄，會調整自己的使用行為；研究也區分了四種帳號共用形式。</p></article><article><h3>作者結論</h3><p>作者指出，共用慣例面對隱私與彼此看見的可能性時並不穩固。</p></article><article><h3>與本研究的關係</h3><p>對照案例：它是多人使用同一 LLM 帳號；我們的場域是多個署名 AI 角色使用同一組織信箱。不能先假定成員把它們看成一位。</p></article></div><p class="source"><a href="https://doi.org/10.1145/3772318.3790460">閱讀原文｜摘要、方法與結果</a></p><aside class="notes">講者提示｜這頁留給細讀，也可直接用來回答老師追問。</aside></section><section class="slide" id="s26" aria-label="第 26 頁"><div class="kicker">文獻 08　Duan 等（2026）　｜　PACM HCI／CSCW｜系統性回顧</div><h2 tabindex="-1">整體研究已談溝通，但量法常不同</h2><p class="venue"><strong>Proceedings of the ACM on Human-Computer Interaction（CSCW 專刊）</strong><br>ACM 期刊文章；系統性回顧　·　<a href="https://portal.core.edu.au/conf-ranks/?by=for&page=1&search=4608&sort=arank&source=ICORE2026">ACM CSCW 會議為 ICORE 2026 A；非本期刊分區</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>依 PRISMA 程序回顧 74 篇人機團隊溝通研究，整理角色、溝通設計、測量及其與團隊結果的關係。</p></article><article><h3>研究發現</h3><p>既有研究往往把溝通量或頻率當指標；代理人會被設計成隊友、建議者或促進者等不同角色。</p></article><article><h3>作者結論</h3><p>作者提出人機團隊溝通的研究架構與後續方法方向。</p></article><article><h3>與本研究的關係</h3><p>給研究定位：我們關心的是溝通『走哪條路』。訊息總量、AI 角色、路徑集中不能互相代替。</p></article></div><p class="source"><a href="https://doi.org/10.1145/3816906">閱讀原文｜§2.2、§3、§5</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide" id="s27" aria-label="第 27 頁"><div class="kicker">文獻 09　Baygi 與 Huysman（2026 卷期）　｜　Strategic Organization｜理論文章</div><h2 tabindex="-1">日常小互動，可能是關係形成的途徑</h2><p class="venue"><strong>Strategic Organization</strong><br>Sage 期刊；理論文章　·　<a href="https://www.scimagojr.com/journalsearch.php?q=11800154593&amp;tip=sid">SCImago 2025 Q1｜Education</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>提出從日常互動隨時間流動的視角理解生成式 AI，並以理論與例子論述；不是資料檢驗。</p></article><article><h3>研究發現</h3><p>提出概念：人在哪裡遇見彼此、如何交換專業與信任，可能隨 AI 使用而重新排列。</p></article><article><h3>作者結論</h3><p>作者主張不宜只評估個別任務，還要追蹤組織成員互動如何長期改變。</p></article><article><h3>與本研究的關係</h3><p>解釋為什麼例行求助值得看。它提供機制視角，不能拿來當社團關係已經變弱的證據。</p></article></div><p class="source"><a href="https://doi.org/10.1177/14761270251385456">閱讀原文｜全文</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide" id="s28" aria-label="第 28 頁"><div class="kicker">附錄　｜　相鄰概念</div><h2 tabindex="-1">三個可用來描述社團現象的概念</h2><div class="grid three"><article><h3>共用信箱</h3><p>可作為多人協作的工作空間，也可能本身就使訊息集結。</p><a href="https://research.ibm.com/publications/working-together-inside-an-emailbox">ECSCW 2005</a>（Springer 會議論文集；未標會議等級）</article><article><h3>網絡中介</h3><p>區分某節點是否位於聯絡路徑中，以及整體是否集中於少數節點。</p><a href="https://doi.org/10.2307/270949">Gould 與 Fernandez</a>（Sociological Methodology；期刊方法論）／<a href="https://doi.org/10.1016/0378-8733(78)90021-7">Freeman</a>（Social Networks；期刊方法論）</article><article><h3>組織慣例</h3><p>區分制度上怎麼規定，和成員實際反覆怎麼做。</p><a href="https://doi.org/10.2307/3556620">Feldman 與 Pentland</a>（Administrative Science Quarterly；理論文；<a href='https://www.scimagojr.com/journalsearch.php?q=16036&amp;tip=sid'>SCImago 2025 Q1｜Sociology and Political Science</a>）</article></div><aside class="notes">講者提示｜概念索引，不作為核心實證篇目。</aside></section></main><nav aria-label="簡報控制"><button id="prev" aria-label="上一頁">←</button><span id="count" aria-live="polite"></span><button id="next" aria-label="下一頁">→</button><button id="notes" aria-pressed="false">講者提示</button><select id="jump" aria-label="跳轉頁面"><option value="0">1 研究構想</option><option value="1">2 會議路線</option><option value="2">3 文獻指引</option><option value="3">4 01　社團觀察</option><option value="4">5 02　可能的機制</option><option value="5">6 初步觀察</option><option value="6">7 兩條相連的主線</option><option value="7">8 文獻 03　Yihe Wang 等（2026）</option><option value="8">9 Qadri 等（2026）｜實地質性研究・預印本</option><option value="9">10 O’Hara、Massimi 與 Khan（2026）｜CSCW 期刊・組織田野</option><option value="10">11 文獻 06　Soda、Iorio 與 Rizzo（2026）</option><option value="11">12 CSCW 理論視角</option><option value="12">13 文獻綜合</option><option value="13">14 研究價值</option><option value="14">15 研究設計</option><option value="15">16 研究設計</option><option value="16">17 與侯老師討論</option><option value="17">18 文獻 01　Hou 等（2025）</option><option value="18">19 文獻 02　Chow 等（2026）</option><option value="19">20 文獻 04　Endacott 與 Leonardi（2022）</option><option value="20">21 文獻 05　Nixon 等（2026）</option><option value="21">22 文獻 07　Suri、Gächter 與 Kube（2026）</option><option value="22">23 Laitinen、Laaksonen 與 Koivula（2021）｜JCMC・自然紀錄</option><option value="23">24 Einola、Khoreva 與 Tienari（2024 卷期）｜Human Relations・個案</option><option value="24">25 Song 等（2026）｜CHI・混合方法</option><option value="25">26 文獻 08　Duan 等（2026）</option><option value="26">27 文獻 09　Baygi 與 Huysman（2026 卷期）</option><option value="27">28 附錄</option></select><button id="print">列印</button></nav><div class="progress" aria-hidden="true"></div><script>
-document.documentElement.classList.add('js');const slides=[...document.querySelectorAll('.slide')],prev=document.querySelector('#prev'),next=document.querySelector('#next'),count=document.querySelector('#count'),note=document.querySelector('#notes');const jump=document.querySelector('#jump');jump.onchange=()=>show(Number(jump.value));let page=0;
-function show(n){page=Math.max(0,Math.min(n,slides.length-1));slides.forEach((s,i)=>{s.classList.toggle('active',i===page);s.setAttribute('aria-hidden',String(i!==page));});count.textContent=(page+1)+' / '+slides.length;jump.value=String(page);prev.disabled=page===0;next.disabled=page===slides.length-1;document.querySelector('.progress').style.width=((page+1)/slides.length*100)+'%';history.replaceState(null,'','#s'+(page+1));window.scrollTo(0,0)}
-prev.onclick=()=>show(page-1);next.onclick=()=>show(page+1);note.onclick=()=>note.setAttribute('aria-pressed',String(document.body.classList.toggle('show-notes')));document.querySelector('#print').onclick=()=>window.print();document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||/^(BUTTON|A|INPUT|SELECT)$/.test(e.target.tagName))return;const k=e.key;if(!['ArrowRight','ArrowLeft','PageDown','PageUp','Home','End',' '].includes(k))return;e.preventDefault();show(k==='Home'?0:k==='End'?slides.length-1:page+(['ArrowLeft','PageUp'].includes(k)?-1:1));});show((Number(location.hash.slice(2))||1)-1);
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>社團成員為什麼先問 AI、請 AI 代傳？｜研究構想（何則文）</title><style>:root{--bg:#eef1ef;--paper:#fff;--ink:#14231f;--muted:#4d605b;--accent:#0b5f55;--accent2:#d98a1f;--soft:#e3efeb;--line:#d3ddd9}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:#1b2a27;color:var(--ink);font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow:hidden}
+#viewport{position:fixed;inset:0 0 56px 0}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:center center}
+.slide{position:absolute;inset:0;background:var(--paper);padding:56px 80px 60px;display:flex;flex-direction:column;justify-content:center;font-size:26px;line-height:1.5;border-top:10px solid var(--accent)}
+.js .slide:not(.active){display:none}
+.kicker{color:var(--accent);font-weight:700;font-size:19px;letter-spacing:.08em;margin-bottom:10px}
+h1{font-size:68px;line-height:1.15;margin:.1em 0 .25em;letter-spacing:-.01em}
+h2{font-size:44px;line-height:1.22;margin:0 0 30px;letter-spacing:-.01em}
+h3{font-size:27px;margin:0 0 8px;line-height:1.3}
+p{margin:0}
+b{font-weight:800}
+small{display:block;color:var(--muted);font-size:21px;line-height:1.45;margin-top:4px}
+.lead{font-size:32px;color:var(--muted)}
+.english{font-size:19px;color:var(--muted);margin-top:14px}
+.small{font-size:18px;color:var(--muted);margin-top:22px}
+.foot{position:absolute;left:80px;bottom:34px;font-size:18px;color:var(--muted)}
+.pno{position:absolute;right:36px;bottom:24px;font-size:16px;color:#8a9a96;font-variant-numeric:tabular-nums}
+.take{margin-top:30px;font-size:25px;padding:14px 22px;background:var(--soft);border-left:6px solid var(--accent);border-radius:4px}
+.take b{color:var(--accent2)}
+/* cover */
+.cover{background:linear-gradient(135deg,#0b5f55 0%,#0e4740 100%);color:#fff;border-top:0}
+.cover .kicker,.cover .lead,.cover .english,.cover .foot{color:#cfe6df}
+.cover h1{color:#fff}
+.byline{margin-top:40px;font-size:24px;display:flex;gap:28px;align-items:baseline}
+.byline span{color:#ffd28a;font-weight:700}
+.cover .pno{color:#8fbcb2}
+/* asks */
+.asks{display:grid;gap:18px}
+.ask{display:flex;gap:22px;align-items:center;background:var(--paper);border:2px solid var(--line);border-radius:14px;padding:16px 24px}
+.ask .n{flex:none;width:54px;height:54px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:28px;display:grid;place-items:center}
+.ask b{font-size:28px}
+.agenda{display:flex;gap:10px;margin-top:26px;font-size:19px}
+.agenda span{flex:1;background:var(--soft);padding:8px 14px;border-radius:8px;color:var(--accent);font-weight:700;text-align:center}
+.agenda i{font-style:normal;color:var(--muted);font-weight:400;margin-left:6px}
+.decide .ask{border-color:var(--accent)}
+/* diagram */
+.dia{width:100%;height:auto;max-height:310px}
+.dia text{font-size:26px;font-weight:700;text-anchor:middle;fill:var(--ink)}
+.dia text.s{font-size:18px;font-weight:400;fill:var(--muted)}
+.dia .person circle{fill:var(--soft);stroke:var(--accent);stroke-width:3}
+.dia .box rect{fill:var(--accent)}.dia .box text{fill:#fff}.dia .box text.s{fill:#cfe6df}
+.dia .ai rect{fill:#fff4e2;stroke:var(--accent2);stroke-width:3}
+.edge{stroke:#5b6f6b;stroke-width:3}
+.def{margin-top:18px;font-size:23px;background:var(--soft);border-left:6px solid var(--accent);padding:14px 22px;border-radius:4px}
+.def em{font-style:normal;color:var(--accent2);font-weight:800}
+.def span{display:block;font-size:19px;color:var(--muted);margin-top:4px}
+/* cards */
+.cards{display:grid;gap:22px}.cards.three{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--paper);border:2px solid var(--line);border-top:8px solid var(--accent);border-radius:12px;padding:22px 24px;font-size:23px}
+.card.hl{border-top-color:var(--accent2);background:#fffaf1}
+.card .num{display:block;font-size:20px;font-weight:800;color:var(--accent);margin-bottom:4px}
+.card.hl .num{color:var(--accent2)}
+.cards.gap .card{border-top-color:var(--accent2)}
+/* steps */
+.steps{display:flex;align-items:stretch;gap:14px}
+.step{flex:1;background:var(--paper);border:2px solid var(--line);border-radius:12px;padding:22px;font-size:22px;position:relative}
+.step span{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;margin-bottom:10px}
+.step.q{border:2px dashed var(--accent2);background:#fffaf1}.step.q span{background:var(--accent2)}
+.arrow,.farr{align-self:center;font-size:40px;color:var(--accent);font-weight:800}
+/* paths */
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.pathcard{border:2px solid var(--line);border-radius:14px;padding:18px 24px;font-size:22px}
+.pathcard.alt{background:#fffaf1;border-color:#f0d7ae}
+.pathcard svg{width:100%;height:auto;max-height:170px}
+.mini text{font-size:28px;font-weight:800;text-anchor:middle;fill:var(--ink)}
+.mini .lbl{font-size:22px;font-weight:700;fill:var(--accent)}
+.mini .p{fill:var(--soft);stroke:var(--accent);stroke-width:3}
+.mini .a{fill:#fff4e2;stroke:var(--accent2);stroke-width:3}
+.mini .e{stroke:#9aa9a5;stroke-width:3;fill:none}
+.mini .e.strong{stroke:var(--accent);stroke-width:5}
+.pathcard.alt .mini .e.strong{stroke:var(--accent2)}
+/* neq */
+.neq{display:grid;gap:14px;margin-bottom:24px}
+.neq div{display:grid;grid-template-columns:1fr 70px 1fr;align-items:center;text-align:center;font-size:32px}
+.neq b{background:var(--soft);padding:12px;border-radius:10px}
+.neq b:last-child{background:#fff4e2}
+.neq i{font-style:normal;font-size:44px;color:var(--accent2);font-weight:800}
+.bul{margin:0;padding-left:1.1em}.bul li{margin:.25em 0;font-size:24px}.bul li::marker{color:var(--accent)}
+.bul.big li{font-size:27px;margin:.45em 0}
+/* table */
+.ev{width:100%;border-collapse:collapse;font-size:20px}
+.ev th{text-align:left;font-size:17px;color:var(--muted);border-bottom:3px solid var(--accent);padding:8px 10px}
+.ev td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.ev td:first-child{font-weight:800;color:var(--accent);white-space:nowrap}
+.ev td:last-child{color:var(--muted);font-size:17px;white-space:nowrap}
+.ev tr.counter td{background:#fffaf1}.ev tr.counter td:first-child{color:var(--accent2)}
+/* RQ */
+.rqs{display:grid;gap:22px}
+.rqc{border:3px solid var(--accent);border-radius:14px;padding:20px 28px 22px;font-size:27px;position:relative}
+.rqc:nth-child(2){border-color:var(--accent2)}
+.tag{display:inline-block;background:var(--accent);color:#fff;font-size:19px;font-weight:800;padding:4px 14px;border-radius:999px;margin-bottom:10px}
+.rqc:nth-child(2) .tag{background:var(--accent2)}
+.rqc b{color:var(--accent)}.rqc:nth-child(2) b{color:#a5650c}
+.lens{margin-top:22px;font-size:19px;color:var(--muted)}
+/* flow */
+.mflow{display:flex;gap:14px;align-items:stretch}
+.fstep{flex:1;background:var(--soft);border-radius:14px;padding:22px 24px;font-size:22px;text-align:center}
+.fstep span{display:block;font-size:20px;font-weight:800;color:var(--accent)}
+.fstep:nth-child(5){background:#fff4e2}
+.unit{margin-top:28px;font-size:22px;border:2px solid var(--line);border-radius:10px;padding:14px 20px}
+.unit b{color:var(--accent)}
+/* survey */
+.survey{display:grid;grid-template-columns:300px 1fr;gap:30px;align-items:start}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.facts div{background:var(--accent);color:#fff;border-radius:12px;padding:12px;text-align:center}
+.facts b{display:block;font-size:38px;line-height:1.1}.facts span{font-size:16px;color:#d4ece5}
+.blocks{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.blocks li{font-size:20px;border-left:6px solid var(--accent);background:#f6f9f8;padding:10px 16px;border-radius:4px}
+.blocks b{display:block;font-size:23px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.two-col h3{color:var(--accent);border-bottom:3px solid var(--accent);padding-bottom:6px;margin-bottom:12px}
+/* divider */
+.divider{background:var(--soft)}
+/* appendix lit slides (original content) */
+.lit{font-size:21px;padding:44px 70px 50px;justify-content:center}
+.lit .kicker{font-size:16px}
+.lit h2{font-size:38px;margin-bottom:12px}
+.lit .venue{font-size:17px;color:var(--muted);margin-bottom:14px}
+.lit .grid{display:grid;gap:14px}.lit .two{grid-template-columns:1fr 1fr}.lit .three{grid-template-columns:repeat(3,1fr)}
+.lit article{border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:10px;padding:14px 20px;font-size:21px}
+.lit article h3{font-size:22px;color:var(--accent)}
+.lit .source{font-size:18px;margin-top:12px}
+.lit .strip{background:var(--soft);border-left:5px solid var(--accent);padding:10px 14px;font-size:17px;margin-top:14px}
+.lit small{font-size:16px}
+a{color:var(--accent)}
+/* notes */
+.notes{display:none;position:absolute;left:80px;right:80px;bottom:10px;background:#fff8e6;border:1px dashed var(--accent2);color:#5a4a2a;font-size:16px;padding:6px 12px;border-radius:6px}
+.show-notes .notes{display:block}
+/* nav */
+nav{position:fixed;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;justify-content:center;gap:10px;background:#14231f;color:#fff;font-size:15px;z-index:5}
+button,select{font:inherit;background:#28403b;border:1px solid #5d7a73;border-radius:6px;color:#fff;padding:6px 12px;cursor:pointer}
+select{max-width:260px}
+button:disabled{opacity:.4}
+.progress{position:fixed;left:0;bottom:0;height:4px;background:var(--accent2);z-index:6}
+/* phone / flow mode */
+body.flow{overflow:auto;background:var(--paper)}
+.flow #viewport{position:static}
+.flow #stage{position:static;width:auto;height:auto;transform:none!important}
+.flow .slide{position:relative;inset:auto;min-height:calc(100vh - 56px);padding:28px 20px 80px;font-size:18px;justify-content:flex-start}
+.flow h1{font-size:36px}.flow h2{font-size:26px;margin-bottom:18px}.flow .lead{font-size:20px}
+.flow .cards.three,.flow .paths,.flow .two-col,.flow .survey,.flow .lit .two,.flow .lit .three{grid-template-columns:1fr}
+.flow .steps,.flow .mflow,.flow .agenda{flex-direction:column}
+.flow .mflow{display:flex;flex-direction:column}
+.flow .arrow,.flow .farr{transform:rotate(90deg);font-size:28px}
+.flow .card,.flow .step,.flow .fstep,.flow .pathcard,.flow .def,.flow .take,.flow .unit,.flow .blocks li{font-size:17px}
+.flow h3{font-size:20px}.flow .ask b{font-size:20px}.flow small{font-size:16px}.flow .ask .n{width:40px;height:40px;font-size:20px}
+.flow .rqc{font-size:19px}.flow .bul li,.flow .bul.big li{font-size:18px}
+.flow .neq div{font-size:18px;grid-template-columns:1fr 36px 1fr}.flow .neq i{font-size:26px}
+.flow .ev{font-size:14px}.flow .ev td:last-child{white-space:normal;font-size:13px}.flow .ev th{font-size:13px}
+.flow .foot{position:static;margin-top:24px}.flow .notes{position:static;margin-top:12px}
+.flow .byline{flex-direction:column;gap:6px;font-size:18px}
+.flow .facts b{font-size:28px}
+.flow .lit{padding:24px 18px 80px}.flow .lit h2{font-size:24px}
+@media print{body{overflow:visible;background:#fff}nav,.progress{display:none}#viewport{position:static}#stage{position:static;transform:none!important}.js .slide:not(.active),.slide{display:flex!important;position:relative;break-after:page;height:720px}}
+nav span{white-space:nowrap}
+.flow nav{gap:6px;font-size:14px}.flow #notes{display:none}.flow select{max-width:150px}.flow button{padding:6px 10px}
+
+</style></head><body>
+<div id="viewport"><div id="stage">
+<!-- 1 -->
+<section class="slide cover" data-title="封面">
+<div class="kicker">研究構想討論｜2026.12.15</div>
+<h1>社團成員為什麼<br>先問 AI、請 AI 代傳？</h1>
+<p class="lead">多 AI 共用信箱中的溝通路徑與現場協調</p>
+<p class="english">The Emergence of AI Communication Hubs — 學生組織共用信箱中的求助、委託轉達與現場協調</p>
+<div class="byline"><b>何則文</b>｜政大 日文系・人工智慧雙主修<span>與 侯宗佑老師 討論</span></div>
+<p class="foot">題目暫定｜目前是研究構想與文獻整理，尚未分析社團原信</p>
+<aside class="notes">講者提示｜開場先說：今天以這份簡報和問卷 v0.2 為準；資料夾裡較早的「瑪瑙人格／團隊動力」文件是舊方向，新方向最接近舊稿 RQ2（協調方式與角色分工的變化）。</aside>
+</section>
+<!-- 2 -->
+<section class="slide" data-title="今天想請老師幫忙">
+<div class="kicker">今天的目的</div>
+<h2>今天想請老師幫我做三個決定</h2>
+<div class="asks">
+<div class="ask"><span class="n">1</span><div><b>研究問題要收斂到哪裡？</b><small>「溝通路徑」與「安排與現場」兩條主線一起做，還是先做一條？</small></div></div>
+<div class="ask"><span class="n">2</span><div><b>問卷要當主資料，還是篩選工具？</b><small>38 人、單一社團、每人回憶一件事，夠不夠？</small></div></div>
+<div class="ask"><span class="n">3</span><div><b>倫理與 IRB 怎麼安排？</b><small>我是社團幹部兼 AI 設定者；老師是否願意擔任主持人？時程？</small></div></div>
+</div>
+<div class="agenda"><span>現象 <i>2–6′</i></span><span>研究問題 <i>6–12′</i></span><span>問卷與樣本 <i>12–17′</i></span><span>倫理與下一步 <i>17–20′</i></span></div>
+<aside class="notes">講者提示｜先把要老師決定的事講出來，讓老師邊聽邊想。最後一頁會回到這三題。</aside>
+</section>
+<!-- 3 -->
+<section class="slide" data-title="場域：一個信箱、多個 AI">
+<div class="kicker">研究場域｜政大金融科技創新實驗室（FTL）</div>
+<h2>社員寄信到同一個信箱，背後是不同的 AI 助理</h2>
+<svg class="dia" viewBox="0 0 1100 300" role="img" aria-label="成員寄信到共用信箱，信箱背後有腦腦、財務腦、瑪瑙三個 AI，再聯絡到其他成員">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6f6b"/></marker></defs>
+<g class="node person"><circle cx="90" cy="150" r="58"/><text x="90" y="146">成員 A</text><text x="90" y="174" class="s">提問／請託</text></g>
+<line x1="152" y1="150" x2="318" y2="150" class="edge" marker-end="url(#ar)"/>
+<g class="node box"><rect x="325" y="95" width="210" height="110" rx="14"/><text x="430" y="146">社團共用信箱</text><text x="430" y="176" class="s">一個入口</text></g>
+<line x1="540" y1="135" x2="655" y2="62" class="edge" marker-end="url(#ar)"/>
+<line x1="540" y1="150" x2="655" y2="150" class="edge" marker-end="url(#ar)"/>
+<line x1="540" y1="165" x2="655" y2="238" class="edge" marker-end="url(#ar)"/>
+<g class="node ai"><rect x="662" y="32" width="180" height="60" rx="30"/><text x="752" y="70">腦腦</text></g>
+<g class="node ai"><rect x="662" y="120" width="180" height="60" rx="30"/><text x="752" y="158">財務腦</text></g>
+<g class="node ai"><rect x="662" y="208" width="180" height="60" rx="30"/><text x="752" y="246">瑪瑙</text></g>
+<line x1="846" y1="150" x2="948" y2="150" class="edge" marker-end="url(#ar)"/>
+<g class="node person"><circle cx="1010" cy="150" r="58"/><text x="1010" y="146">成員 B</text><text x="1010" y="174" class="s">當事人</text></g>
+</svg>
+<div class="def"><b>本研究暫用詞「AI 溝通樞紐」</b>：同一件社務的確認、轉達或協調，<em>反覆</em>經過共用信箱裡的 AI，而不是人與人直接聯絡。<span>AI 收信多，不等於有中介地位。</span></div>
+<aside class="notes">講者提示｜研究主角是人與人之間的合作，不是 AI 的人格或回答品質。各 AI 的署名只說明訊息從哪來，不視為後台身分驗證。</aside>
+</section>
+<!-- 4 -->
+<section class="slide" data-title="觀察到的三種做法">
+<div class="kicker">初步觀察｜不是分析結果</div>
+<h2>事情有人處理了——但人還會彼此聯絡嗎？</h2>
+<div class="cards three">
+<div class="card"><span class="num">01</span><h3>直接問 AI</h3><p>想確認時間、流程或分工，先寄信給社團信箱。</p></div>
+<div class="card hl"><span class="num">02</span><h3>請 AI 代問</h3><p>明明知道當事人是誰，也請 AI 幫忙確認或轉達。</p></div>
+<div class="card"><span class="num">03</span><h3>直接採納</h3><p>有時把 AI 回覆中的安排，理解為可以照做。</p></div>
+</div>
+<p class="take">最反直覺的是 <b>02</b>：本可找人，卻請 AI 代傳。</p>
+<aside class="notes">講者提示｜這三點是研究者的初步觀察，用來說明動機，不是資料分析結果。</aside>
+</section>
+<!-- 5 -->
+<section class="slide" data-title="一個例子：安排與現場">
+<div class="kicker">一個例子｜研究者本人的回憶，只用來說明動機</div>
+<h2>AI 的安排看起來可行，現場卻可能對不上</h2>
+<div class="steps">
+<div class="step"><span>1</span><h3>出現疑慮</h3><p>辦活動時察覺：AI 安排的工作，可能和現場的人、資源或進度對不上。</p></div>
+<div class="arrow">→</div>
+<div class="step"><span>2</span><h3>找真人開會</h3><p>逐一跟當事人核對，而不是讓大家直接照 AI 的安排做。</p></div>
+<div class="arrow">→</div>
+<div class="step q"><span>?</span><h3>留給研究回答</h3><p>哪一項不符？誰先察覺？誰核對後承接？最後改了什麼？</p></div>
+</div>
+<p class="take">不先假定發生了事故；要看團隊怎麼把「看似完整的安排」修成「現場能執行的版本」。</p>
+<aside class="notes">講者提示｜是否有人真的採信、最後如何收尾，還待證據。</aside>
+</section>
+<!-- 6 -->
+<section class="slide" data-title="主線 A：溝通路徑">
+<div class="kicker">主線 A｜溝通路徑</div>
+<h2>代傳之後，人會回到直接溝通，還是一直繞經 AI？</h2>
+<div class="paths">
+<div class="pathcard">
+<h3>牽線</h3>
+<svg viewBox="0 0 460 170" role="img" aria-label="牽線：A 經 AI 聯絡 B，之後 A 與 B 直接協調"><g class="mini">
+<circle cx="50" cy="55" r="34" class="p"/><text x="50" y="62">A</text>
+<rect x="190" y="25" width="80" height="60" rx="30" class="a"/><text x="230" y="62">AI</text>
+<circle cx="410" cy="55" r="34" class="p"/><text x="410" y="62">B</text>
+<line x1="86" y1="55" x2="186" y2="55" class="e"/><line x1="274" y1="55" x2="374" y2="55" class="e"/>
+<path d="M60 92 Q230 175 400 92" class="e strong"/><text x="230" y="160" class="lbl">後續：A ↔ B 直接談</text></g></svg>
+<p>AI 讓人接上線，之後由成員直接協調。</p></div>
+<div class="pathcard alt">
+<h3>持續中轉</h3>
+<svg viewBox="0 0 460 170" role="img" aria-label="持續中轉：每一輪追問與確認都仍經過 AI"><g class="mini">
+<circle cx="50" cy="55" r="34" class="p"/><text x="50" y="62">A</text>
+<rect x="190" y="25" width="80" height="60" rx="30" class="a"/><text x="230" y="62">AI</text>
+<circle cx="410" cy="55" r="34" class="p"/><text x="410" y="62">B</text>
+<line x1="86" y1="48" x2="186" y2="48" class="e strong"/><line x1="86" y1="64" x2="186" y2="64" class="e strong"/>
+<line x1="274" y1="48" x2="374" y2="48" class="e strong"/><line x1="274" y1="64" x2="374" y2="64" class="e strong"/>
+<text x="230" y="140" class="lbl">後續：A ↔ AI ↔ B</text></g></svg>
+<p>下一輪追問、確認或異議，仍回到 AI。</p></div>
+</div>
+<p class="take">候選機制：個人反覆選擇低摩擦的聯絡方式，逐漸改變整個團隊的溝通路徑。</p>
+<aside class="notes">講者提示｜圖示為概念，不是社團實測。要看同一件事的第二、第三輪找誰。</aside>
+</section>
+<!-- 7 -->
+<section class="slide" data-title="主線 B：安排與現場">
+<div class="kicker">主線 B｜安排與現場</div>
+<h2>「AI 回了」不等於「事情定了」</h2>
+<div class="neq">
+<div><b>已回覆</b><i>≠</i><b>真人已接手</b></div>
+<div><b>有排程</b><i>≠</i><b>已核准</b></div>
+<div><b>已核准</b><i>≠</i><b>現場可執行</b></div>
+</div>
+<ul class="bul">
+<li>誰以為安排已經確認？</li>
+<li>出現落差時，誰重查、重新分工，並確認有人接手？</li>
+</ul>
+<aside class="notes">講者提示｜別預設中心化一定造成混亂。例行工作可能順利；發現落差後也可能及早修復。</aside>
+</section>
+<!-- 8 -->
+<section class="slide" data-title="文獻已經看到什麼">
+<div class="kicker">文獻｜每個環節都有線索</div>
+<h2>文獻已看到片段：先問 AI、代傳、責任錯覺、人工查核</h2>
+<table class="ev">
+<tr><th>環節</th><th>研究</th><th>看到什麼</th><th>出版等級</th></tr>
+<tr><td>先問 AI</td><td>Hou 等（2025）</td><td>學生先問 AI，也把同學引向 AI</td><td>ITiCSE｜ICORE B</td></tr>
+<tr><td>請 AI 代傳</td><td>Yihe Wang 等（2026）SeeSawBot</td><td>請 AI 私訊提醒組員，不透露自己</td><td>CHI｜ICORE A*</td></tr>
+<tr><td>已回覆 ≠ 接手</td><td>Qadri 等（2026）</td><td>AI 主動回覆，讓人以為有人處理（受訪者說法）</td><td>arXiv 預印本｜不分級</td></tr>
+<tr><td>仍需人查核</td><td>O’Hara、Massimi 與 Khan（2026）</td><td>AI 會議摘要被當紀錄，也被當校訂起點</td><td>CSCW 期刊｜SCImago Q2</td></tr>
+<tr class="counter"><td>反向證據</td><td>Soda、Iorio 與 Rizzo（2026）</td><td>Copilot 導入後，協作時間增加、接觸變廣</td><td>arXiv 預印本｜不分級</td></tr>
+</table>
+<p class="small">逐篇方法、發現與限制見附錄。分級反映出版場域，不代表個別研究的證據強度。</p>
+<aside class="notes">講者提示｜不要把個案、預印本、理論文章當成同等證據。Soda 是重要反例：它量到人的數位協作，沒有辨識哪些互動經 AI 代傳。</aside>
+</section>
+<!-- 9 -->
+<section class="slide" data-title="研究缺口">
+<div class="kicker">研究缺口</div>
+<h2>還缺的是：同一件事從頭到尾怎麼走</h2>
+<div class="cards three gap">
+<div class="card"><h3>從一次到慣例</h3><p>尚未找到直接追蹤共用組織信箱中，反覆代傳何時成為預設的田野研究。</p></div>
+<div class="card"><h3>從安排到執行</h3><p>AI 產出怎麼變成「可照做的指示」？哪一段仍需要人核對？</p></div>
+<div class="card"><h3>從問題到修復</h3><p>人如何發現落差、拉回當事人重新協調？也納入不需修復的反例。</p></div>
+</div>
+<p class="small">缺口限於目前查到的文獻；多 AI 共用信箱是研究場域，不單憑配置宣稱理論創新。</p>
+<aside class="notes">講者提示｜焦點是溝通路徑如何影響共同確認與執行，而不是 AI 有多少人格。</aside>
+</section>
+<!-- 10 -->
+<section class="slide rq" data-title="研究問題（草擬）">
+<div class="kicker">研究問題｜草擬，想請老師一起修</div>
+<h2>兩個研究問題</h2>
+<div class="rqs">
+<div class="rqc"><span class="tag">RQ1｜溝通路徑</span><p>社團成員遇到社務時，<b>在什麼情況下先問 AI、請 AI 代傳</b>？代傳之後，是回到人與人直接協調，還是每一輪都繞經 AI？</p></div>
+<div class="rqc"><span class="tag">RQ2｜安排與現場</span><p>當 AI 提出的安排和現場條件對不上時，<b>誰以為已確認、誰察覺落差、誰重查並重新分工</b>？</p></div>
+</div>
+<p class="lens">理論視角：情境行動（Suchman）——計畫是行動的參考，不是現場本身｜協調工作（Schmidt 與 Bannon）</p>
+<aside class="notes">講者提示｜這是從簡報兩條主線改寫的草擬版。請老師判斷：兩題都做，還是先做一題（RQ2 可先作事件比較）？</aside>
+</section>
+<!-- 11 -->
+<section class="slide" data-title="研究方法流程">
+<div class="kicker">研究設計｜解釋型序列混合研究</div>
+<h2>先用問卷描出模式，再用訪談重建事件</h2>
+<div class="mflow">
+<div class="fstep"><span>01</span><h3>全體邀請問卷</h3><p>符合資格的成員（約 38 位）<br>回想最近一次社務</p></div>
+<div class="farr">→</div>
+<div class="fstep"><span>02</span><h3>按結果挑人訪談</h3><p>重建事件時間線<br>盡量訪同一事件兩端</p></div>
+<div class="farr">→</div>
+<div class="fstep"><span>03</span><h3>合併解讀</h3><p>問卷模式＋訪談重建<br>放進同一張表比對</p></div>
+</div>
+<div class="unit"><b>分析單位</b>：一個社務事件　<b>郵件紀錄</b>：只在取得所需審查與同意後，才用獲准郵件對照</div>
+<p class="small">方法依據｜Fetters、Curry 與 Creswell（2013），Health Services Research</p>
+<aside class="notes">講者提示｜記錄兩種資料不一致之處。自陳不是客觀網絡資料；小樣本、單一社團不作普遍因果推論。</aside>
+</section>
+<!-- 12 -->
+<section class="slide" data-title="問卷設計">
+<div class="kicker">問卷 v0.2｜草稿，尚未發放</div>
+<h2>問卷不問「AI 有沒有搞亂」，問「當時怎麼做」</h2>
+<div class="survey">
+<div class="facts"><div><b>18</b><span>題</span></div><div><b>6–8</b><span>分鐘（預估）</span></div><div><b>38</b><span>位預計邀請</span></div><div><b>4 週</b><span>內最近一次社務</span></div></div>
+<ol class="blocks">
+<li><b>A 平常怎麼確認與協調</b>　頻率：先問 AI／直接找人／請 AI 代傳</li>
+<li><b>B 最近一次的事</b>　第一步找誰、知不知道該找誰、之後有沒有直接對接</li>
+<li><b>C 安排與修正</b>　以為是草案還是已確認？有沒有發現不符？誰修正？</li>
+<li><b>D 信任、幫助與返工</b>　資訊信任與安排信任分開；幫助與返工分開</li>
+</ol>
+</div>
+<p class="small">只做描述性分析：分開記錄受邀數、有效回收數與每題適用分母；不以顯著性檢定或回憶問卷宣稱因果。</p>
+<aside class="notes">講者提示｜主要比較：知道且能直聯者中先問 AI 的比例；AI 介入後是否轉回直接聯絡；看到 AI 安排者中不經人確認就照做的比例。</aside>
+</section>
+<!-- 13 -->
+<section class="slide" data-title="訪談：挑誰、問什麼">
+<div class="kicker">從問卷到訪談</div>
+<h2>訪談挑不同路徑的人，逐步重建時間線</h2>
+<div class="two-col">
+<div><h3>挑誰</h3><ul class="bul">
+<li>反覆透過 AI 的人／牽線後改直聯的人</li>
+<li>被 AI 聯絡的收件人</li>
+<li>發現落差、召集核對的人</li>
+<li>也保留順利的案例與相反解釋</li></ul></div>
+<div><h3>問什麼</h3><ul class="bul">
+<li>當時手上有哪些資訊？</li>
+<li>後來發現哪裡不符？</li>
+<li>誰找人、核對、更新安排、確認接手？</li>
+<li>不知道的部分就標「未知」</li></ul></div>
+</div>
+<aside class="notes">講者提示｜例：同一封信，請託者認為只是轉達，收件者可能以為是正式指示——所以要訪同一事件的兩端。</aside>
+</section>
+<!-- 14 -->
+<section class="slide" data-title="倫理與研究者角色">
+<div class="kicker">倫理與研究者角色</div>
+<h2>我是局內人，所以招募和資料要和我的幹部身分分開</h2>
+<ul class="bul big">
+<li>我是社團幹部，也是 AI 的設定者之一 → <b>不以幹部身分直接邀請</b></li>
+<li>目前<b>未讀取社團原信</b>做研究分析；郵件需審查與同意才使用</li>
+<li>問卷不自動蒐集信箱；聯絡資料與答案分開，以研究代碼連結</li>
+<li>小社團有再識別風險 → <b>不承諾完全匿名</b></li>
+<li>本校學生計畫需由校內教研人員擔任 IRB 主持人</li>
+</ul>
+<aside class="notes">講者提示｜正式招募與發放前先確認研究倫理與同意程序，並用虛構案例測試跳題。</aside>
+</section>
+<!-- 15 -->
+<section class="slide" data-title="預期貢獻">
+<div class="kicker">預期貢獻</div>
+<h2>把效率、人際協調與修復成本分開看</h2>
+<div class="cards three">
+<div class="card"><h3>經驗</h3><p>用真實社務辨認三種走法：牽線後直接談、後續都依賴 AI、碰到落差由人接手。</p></div>
+<div class="card"><h3>概念</h3><p>區分溝通集中、決策權與現場控制；不能用寄信量代替。</p></div>
+<div class="card"><h3>設計</h3><p>何時適合 AI 代傳、何時拉回當事人；如何標明「待確認／已核准／已接手」。</p></div>
+</div>
+<p class="take">不是先證明 AI 讓人疏遠，而是找出哪些條件讓它促進合作，哪些條件把查核與修復留給真人。</p>
+<aside class="notes">講者提示｜價值是把看不到的維護工作變成可觀察、可討論的對象。</aside>
+</section>
+<!-- 16 -->
+<section class="slide" data-title="已知限制">
+<div class="kicker">我已經想到的限制</div>
+<h2>先把限制攤開，請老師幫我判斷哪些最致命</h2>
+<ul class="bul big">
+<li><b>單一社團、約 38 人</b>：只能描述，不能推論</li>
+<li><b>每人回憶一件事</b>：能不能回答「變成慣例」？</li>
+<li><b>沒有基準線</b>：AI 進來之前大家怎麼協調？</li>
+<li><b>自陳資料</b>：不是客觀網絡資料；要不要改以郵件紀錄為主？</li>
+</ul>
+<aside class="notes">講者提示｜這些是預期老師會追問的點，主動提出比被問到好。</aside>
+</section>
+<!-- 17 -->
+<section class="slide decide" data-title="請老師給建議">
+<div class="kicker">請老師給建議</div>
+<h2>今天想定下的三件事</h2>
+<div class="asks">
+<div class="ask"><span class="n">1</span><div><b>收斂成哪一個研究問題？</b><small>RQ1 溝通路徑、RQ2 安排與現場：一起做，還是先做一條？</small></div></div>
+<div class="ask"><span class="n">2</span><div><b>資料以什麼為主？</b><small>問卷當主資料，還是只做篩選、改以訪談或（獲准的）郵件紀錄為主？</small></div></div>
+<div class="ask"><span class="n">3</span><div><b>IRB 與時程</b><small>招募、同意、既有郵件的範圍怎麼定？老師是否願意擔任主持人？下一步期限？</small></div></div>
+</div>
+<p class="foot">謝謝老師｜逐篇文獻見附錄（右下選單可直接跳頁）</p>
+<aside class="notes">講者提示｜最後幾分鐘約定下一步與期限。</aside>
+</section>
+<!-- appendix divider -->
+<section class="slide divider" data-title="附錄">
+<div class="kicker">附錄</div>
+<h2>逐篇文獻與出版等級，備老師追問</h2>
+<p class="lead">出版來源說明 → 核心文獻 → 理論視角 → 其他文獻 → 相鄰概念</p>
+</section>
+
+<section class="slide lit" data-title="附錄・文獻指引"><div class="kicker">文獻指引　｜　出版來源與等級</div><h2>會議、期刊和預印本要分開看</h2><div class="grid three"><article><h3>ACM 會議</h3><p>SeeSawBot、Song：CHI <b>A*</b>。Hou：ITiCSE <b>B</b>。</p><a href="https://portal.core.edu.au/conf-ranks/?by=for&page=1&search=4608&sort=arank&source=ICORE2026">ICORE 2026 分級</a></article><article><h3>期刊</h3><p>每頁標完整刊名。Q1／Q2 採 SCImago 2025 的指定學科類別。Springer 的 CSCW 期刊與 ACM 的 CSCW 會議並非同一刊物。</p></article><article><h3>預印本／工作論文</h3><p>arXiv 和 CeDEx 不是期刊，不標 Q 或 A。書章也不套用期刊分區。</p></article></div><p class="strip">分級反映出版場域，不代表個別研究的證據強度。最直接的證據，仍要看方法、資料與本研究的關聯。</p><aside class="notes">講者提示｜這是現在可核實的榜單年份，並非每篇論文出版當年的排名。</aside></section><section class="slide lit" data-title="附錄・文獻 03 Yihe Wang 等（2026）"><div class="kicker">文獻 03　Yihe Wang 等（2026）　｜　CHI｜八週實地部署</div><h2>知道要找誰，仍請 AI 代傳</h2><p class="venue"><strong>Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems</strong><br>ACM 會議論文　·　<a href="https://portal.core.edu.au/conf-ranks/?by=for&page=1&search=4608&sort=arank&source=ICORE2026">ICORE 2026：A*</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>在大學課程導入 SeeSawBot，涵蓋 18 組、105 位同意參與者；以雙週反思問卷與事後訪談研究 Slack 私訊與群組互動。</p></article><article><h3>研究發現</h3><p>圖 6 匿名改寫了一個真實案例：學生請 AI 私訊提醒組員，不透露自己；有受訪者說，直接催促怕顯得強勢。</p></article><article><h3>作者結論</h3><p>作者將 AI 視為跨越私下與公開空間的中介；它能承擔部分提醒與問責的情緒勞動；研究也記錄了共同玩 bot 的連結經驗，以及容易迎合或被操弄的風險。</p></article><article><h3>與本研究的關係</h3><p>直接對應「本可找人卻請 AI 代傳」。沒有量化直聯是否長期減少，也沒有檢驗全隊是否以 AI 為中心。</p></article></div><p class="source"><a href="https://doi.org/10.1145/3772318.3791880">閱讀原文｜§7.2.3、圖 6、§9</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide lit" data-title="附錄・Qadri 等（2026）"><div class="kicker">Qadri 等（2026）｜實地質性研究・預印本</div><h2>AI 回覆了，不一定有人真的接手</h2><p class="venue"><strong>arXiv:2609.29901</strong><br>預印本；本次未核實正式同儕審查版本　·　不分級</p><div class="grid two matrix"><article><h3>研究方法</h3><p>科技公司在 20 多個團隊部署 Team Agent 五個月，並以訪談探問人怎麼把它放進日常工作。</p></article><article><h3>研究發現</h3><p>一名受訪者描述 AI 主動回覆讓其他人以為有人處理；也有人因為感到被監看而另找沒有 AI 的空間。</p></article><article><h3>作者結論</h3><p>AI 主動介入會碰上團隊原有的默契，促使人重新協商角色、信任與行動權。</p></article><article><h3>與本研究的關係</h3><p>比較「已回覆」「真人已接手」「已完成」。旁觀者效應是受訪者的說法，不是研究驗證的普遍效果。</p></article></div><p class="source"><a href="https://arxiv.org/html/2609.29901v1">閱讀原文｜§3.2–3.3、§4.3.3</a></p><aside class="notes">講者提示｜這頁留給細讀，也可直接用來回答老師追問。</aside></section><section class="slide lit" data-title="附錄・O’Hara、Massimi 與 Khan（2026）"><div class="kicker">O’Hara、Massimi 與 Khan（2026）｜CSCW 期刊・組織田野</div><h2>進了正式管道，還需要人查核</h2><p class="venue"><strong>Computer Supported Cooperative Work (CSCW): The Journal of Collaborative Computing and Work Practices</strong><br>Springer 期刊論文　·　<a href="https://www.scimagojr.com/journalsearch.php?q=24304&amp;tip=sid">SCImago 2025 Q2｜Computer Science (miscellaneous)</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>在企業實地研究嵌入 Slack 和工作系統的 Plaito。透過訪談與工作例子，重建 AI 輸出如何進入後續協作。</p></article><article><h3>研究發現</h3><p>會議摘要附在行事曆、可進入組織紀錄；有被視為正式紀錄的可能，也被當作需人工校訂的起點。</p></article><article><h3>作者結論</h3><p>作者把組織 AI 視為協作基礎設施；準確紀錄要靠 AI 產出與人的查核、修訂相互配合。</p></article><article><h3>與本研究的關係</h3><p>社團信箱的署名只能說明訊息從哪裡來，不能證明誰已核准或有人確認現況。</p></article></div><p class="source"><a href="https://link.springer.com/article/10.1007/s10606-026-09549-1">閱讀原文｜§3.3、會議摘要與紀錄</a></p><aside class="notes">講者提示｜這頁留給細讀，也可直接用來回答老師追問。</aside></section><section class="slide lit" data-title="附錄・文獻 06 Soda、Iorio 與 Rizzo（2026）"><div class="kicker">文獻 06　Soda、Iorio 與 Rizzo（2026）　｜　arXiv｜職場準實驗預印本</div><h2>反向證據：AI 使用後，人際協作也可能增加</h2><p class="venue"><strong>arXiv:2610.32461</strong><br>預印本；本次未核實正式同儕審查版本　·　不分級</p><div class="grid two matrix"><article><h3>研究方法</h3><p>12,040 名員工、13 個月的 Microsoft 365 行為資料，以 Copilot 分階段導入做準實驗，並以工具變數分析補強。</p></article><article><h3>研究發現</h3><p>研究估計協作時間增加、接觸對象變廣；既有強連結加強的跡象較不穩健，整體估計之一的區間跨零。</p></article><article><h3>作者結論</h3><p>作者認為 AI 不必然取代合作，也可能伴隨更多人際協作與網絡變化。</p></article><article><h3>與本研究的關係</h3><p>是重要反例。它量到人的數位協作，沒有辨識哪些互動經 AI 代傳，也不等於衡量感情。</p></article></div><p class="source"><a href="https://arxiv.org/html/2610.32461v1">閱讀原文｜§2、§3.2–3.3</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide lit" data-title="附錄・CSCW 理論視角"><div class="kicker">CSCW 理論視角</div><h2>計畫是現場行動的參考，不是現場本身</h2><div class="grid two"><article><h3>情境行動｜Suchman</h3><p>計畫是人理解與處理現場情況的資源；真正怎麼做，仍要對照當下的條件。<br><a href="https://doi.org/10.1017/CBO9780511808418.008">Situated Actions</a>（Cambridge University Press 書章；不適用期刊分區）</p></article><article><h3>協調工作｜Schmidt 與 Bannon</h3><p>除了執行工作，團隊還得對齊分工、處理例外、更新狀態。逐一核對與重新協調，就可以用這個概念理解。<br><a href="https://doi.org/10.1007/BF00752449">Taking CSCW Seriously</a>（Springer CSCW 期刊理論文；<a href="https://www.scimagojr.com/journalsearch.php?q=24304&amp;tip=sid">SCImago 2025 Q2｜Computer Science (misc.)</a>）</p></article></div><p class="strip">兩篇是理論框架，不是 AI 造成社團混亂的實證。</p><aside class="notes">講者提示｜協調與修復常由人完成，但在只看 AI 回覆數或任務表時容易被忽略。</aside></section><section class="slide lit" data-title="附錄・文獻 01 Hou 等（2025）"><div class="kicker">文獻 01　Hou 等（2025）　｜　ACM ITiCSE｜同儕審查會議論文</div><h2>同儕求助為什麼轉向 AI？</h2><p class="venue"><strong>Proceedings of the 30th ACM Conference on Innovation and Technology in Computer Science Education</strong><br>ACM 會議論文　·　<a href="https://portal.core.edu.au/conf-ranks/?by=for&page=1&search=4608&sort=arank&source=ICORE2026">ICORE 2026：B</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>訪談北美 7 所研究型大學的 17 名資訊相關科系大學生，採半結構訪談與主題分析。</p></article><article><h3>研究發現</h3><p>學生描述自己先問 AI；也有人在同學來求助時，把對方引向 AI，而不自己解答。</p></article><article><h3>作者結論</h3><p>作者認為，生成式 AI 正改變學習社群中的求助與互助慣例。</p></article><article><h3>與本研究的關係</h3><p>支持「直接問 AI」這一段，也提醒我們觀察幫助者的角色。不能用訪談推定社團互動變少的幅度或因果。</p></article></div><p class="source"><a href="https://arxiv.org/html/2504.09779v1">閱讀原文｜§3、§4.1</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide lit" data-title="附錄・文獻 02 Chow 等（2026）"><div class="kicker">文獻 02　Chow 等（2026）　｜　arXiv｜情境實驗預印本</div><h2>可以把『想問』和『真的問』分開</h2><p class="venue"><strong>arXiv:2611.25269</strong><br>預印本；本次未核實正式同儕審查版本　·　不分級</p><div class="grid two matrix"><article><h3>研究方法</h3><p>248 名知識工作者閱讀假想工作情境；研究操弄是否用 AI、任務類型等條件，以模型比較求助意願。</p></article><article><h3>研究發現</h3><p>腦力激盪與校稿情境中，AI 組向同事求助的意願較低；查找資訊、尋求肯定的單獨差異不顯著。</p></article><article><h3>作者結論</h3><p>作者認為，求助意願的變化與任務種類、AI 使用是否對同事可見有關。</p></article><article><h3>與本研究的關係</h3><p>不能把「查資訊時更少找人」當成這篇已證明。社團案需要追實際聯絡，並區分共享信箱與共同可見的對話。</p></article></div><p class="source"><a href="https://arxiv.org/html/2611.25269v1">閱讀原文｜§3、§4.1–4.2</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide lit" data-title="附錄・文獻 04 Endacott 與 Leonardi（2022）"><div class="kicker">文獻 04　Endacott 與 Leonardi（2022）　｜　Human Communication Research｜比較式田野研究</div><h2>代寄也可能改變訊息怎麼被理解</h2><p class="venue"><strong>Human Communication Research</strong><br>Oxford University Press／ICA 期刊論文　·　<a href="https://www.scimagojr.com/journalsearch.php?q=14772&amp;tip=sid">SCImago 2025 Q1｜Communication</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>歸納比較兩種真實使用的 AI 排程工具，觀察工具代為溝通時，委託者與聯絡對象如何處理、形成印象。</p></article><article><h3>研究發現</h3><p>較自主的工具使用者較感到難以控制自己給人的印象；某些情況下，收訊者會把對 AI 的印象轉到委託者身上。</p></article><article><h3>作者結論</h3><p>作者指出，當 AI 可自主作溝通決定，人便不再完全掌控自己如何被呈現。</p></article><article><h3>與本研究的關係</h3><p>提示我們問：成員把 AI 的訊息聽成誰的意思？研究是個人排程代理，並非多角色共用社團信箱。</p></article></div><p class="source"><a href="https://doi.org/10.1093/hcr/hqac009">閱讀原文｜摘要與 Discussion</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide lit" data-title="附錄・文獻 05 Nixon 等（2026）"><div class="kicker">文獻 05　Nixon 等（2026）　｜　arXiv v2｜短時團隊實驗預印本</div><h2>任務還在做，人可能較少彼此接話</h2><p class="venue"><strong>arXiv:2607.27179 v2</strong><br>預印本；本次未核實正式同儕審查版本　·　不分級</p><div class="grid two matrix"><article><h3>研究方法</h3><p>33 組、75 名納入分析的學生；比較兩名學生加 AI 與三名學生組。在道德抉擇任務中分析文字對話與問卷。</p></article><article><h3>研究發現</h3><p>AI 組學生的參與、回應與社會影響指標較低，也自陳較低的歸屬與連結；內容新穎度未見顯著差異。</p></article><article><h3>作者結論</h3><p>作者認為有 AI 的團隊可能出現人際互動成本，但未能確定何時出現。</p></article><article><h3>與本研究的關係</h3><p>要分開量「事情做得怎樣」與「人怎樣互動」。實驗替換一名人類，不能等同原團隊新增 AI。</p></article></div><p class="source"><a href="https://arxiv.org/html/2607.27179v2">閱讀原文｜§3、§4.2</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide lit" data-title="附錄・文獻 07 Suri、Gächter 與 Kube（2026）"><div class="kicker">文獻 07　Suri、Gächter 與 Kube（2026）　｜　CeDEx｜規則遵從實驗工作論文</div><h2>照 AI 安排做，不等於 AI 已取得權威</h2><p class="venue"><strong>CeDEx Discussion Paper Series 2026-02</strong><br>University of Nottingham 工作論文　·　不分級</p><div class="grid two matrix"><article><h3>研究方法</h3><p>977 位美國線上參與者進行有金錢代價的等待任務；同一條規則分別標示由 ChatGPT 或真人設定。</p></article><article><h3>研究發現</h3><p>兩組遵從率接近：64.3% 與 63.9%。</p></article><article><h3>作者結論</h3><p>在這個任務，規則來源標示本身沒有明顯改變遵從。</p></article><article><h3>與本研究的關係</h3><p>社團案要區分信任 AI、以為幹部已核准，以及單純配合；不能從遵從直接推知正當授權。</p></article></div><p class="source"><a href="https://www.nottingham.ac.uk/cedex/documents/papers/cedex-discussion-paper-2026-02.pdf">閱讀原文｜摘要、實驗設計與結果</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide lit" data-title="附錄・Laitinen、Laaksonen 與 Koivula（2021）"><div class="kicker">Laitinen、Laaksonen 與 Koivula（2021）｜JCMC・自然紀錄</div><h2>用整段互動，而非單封訊息，研究團隊</h2><p class="venue"><strong>Journal of Computer-Mediated Communication</strong><br>Oxford University Press／ICA 期刊論文　·　<a href="https://www.scimagojr.com/journalsearch.php?q=18232&amp;tip=sid">SCImago 2025 Q1｜Communication</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>從新聞團隊 45,940 則 Slack 訊息辨認 84 段 bot 相關互動，以質性內容分析結合互動歷程分析。</p></article><article><h3>研究發現</h3><p>在這些互動中，bot 的回應有時把對話帶向關係與情緒交流。</p></article><article><h3>作者結論</h3><p>作者認為團隊自行設定的社交 bot 有可能支持關係型溝通。</p></article><article><h3>與本研究的關係</h3><p>提供事件取樣方法與有利反例。不是導入前後比較，不能說全隊的閒聊因此增加。</p></article></div><p class="source"><a href="https://doi.org/10.1093/jcmc/zmab012">閱讀原文｜摘要、方法與結果</a></p><aside class="notes">講者提示｜這頁留給細讀，也可直接用來回答老師追問。</aside></section><section class="slide lit" data-title="附錄・Einola、Khoreva 與 Tienari（2024 卷期）"><div class="kicker">Einola、Khoreva 與 Tienari（2024 卷期）｜Human Relations・個案</div><h2>AI 也可能放大本來就有的張力</h2><p class="venue"><strong>Human Relations</strong><br>Sage／Tavistock 期刊論文；2023 線上、2024 卷期　·　<a href="https://www.scimagojr.com/journalsearch.php?q=27069&amp;tip=sid">SCImago 2025 Q1｜Social Sciences (miscellaneous)</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>質性個案研究，分析工作場所導入被命名為 Max 的擬人化自動化系統後，組織成員如何感受並回應。</p></article><article><h3>研究發現</h3><p>不同群體對同一個 Max 的感受不同；導入過程使原有的情緒和權力張力更明顯。</p></article><article><h3>作者結論</h3><p>作者主張，與技術互動可能放大組織中既有的集體情緒。</p></article><article><h3>與本研究的關係</h3><p>提醒我們不要把所有協調問題歸給 AI：原有分工、熟悉程度和權力關係也可能影響誰願意開口。</p></article></div><p class="source"><a href="https://doi.org/10.1177/00187267231206328">閱讀原文｜研究方法與分析</a></p><aside class="notes">講者提示｜這頁留給細讀，也可直接用來回答老師追問。</aside></section><section class="slide lit" data-title="附錄・Song 等（2026）"><div class="kicker">Song 等（2026）｜CHI・混合方法</div><h2>共用帳號，和共用組織入口，不是一回事</h2><p class="venue"><strong>Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems</strong><br>ACM 會議論文　·　<a href="https://portal.core.edu.au/conf-ranks/?by=for&page=1&search=4608&sort=arank&source=ICORE2026">ICORE 2026：A*</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>245 人問卷、36 人訪談，研究人如何共用 LLM 訂閱帳號，以及由此形成的共同使用慣例。</p></article><article><h3>研究發現</h3><p>使用者知道其他人可能看到紀錄，會調整自己的使用行為；研究也區分了四種帳號共用形式。</p></article><article><h3>作者結論</h3><p>作者指出，共用慣例面對隱私與彼此看見的可能性時並不穩固。</p></article><article><h3>與本研究的關係</h3><p>對照案例：它是多人使用同一 LLM 帳號；我們的場域是多個署名 AI 角色使用同一組織信箱。不能先假定成員把它們看成一位。</p></article></div><p class="source"><a href="https://doi.org/10.1145/3772318.3790460">閱讀原文｜摘要、方法與結果</a></p><aside class="notes">講者提示｜這頁留給細讀，也可直接用來回答老師追問。</aside></section><section class="slide lit" data-title="附錄・文獻 08 Duan 等（2026）"><div class="kicker">文獻 08　Duan 等（2026）　｜　PACM HCI／CSCW｜系統性回顧</div><h2>整體研究已談溝通，但量法常不同</h2><p class="venue"><strong>Proceedings of the ACM on Human-Computer Interaction（CSCW 專刊）</strong><br>ACM 期刊文章；系統性回顧　·　<a href="https://portal.core.edu.au/conf-ranks/?by=for&page=1&search=4608&sort=arank&source=ICORE2026">ACM CSCW 會議為 ICORE 2026 A；非本期刊分區</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>依 PRISMA 程序回顧 74 篇人機團隊溝通研究，整理角色、溝通設計、測量及其與團隊結果的關係。</p></article><article><h3>研究發現</h3><p>既有研究往往把溝通量或頻率當指標；代理人會被設計成隊友、建議者或促進者等不同角色。</p></article><article><h3>作者結論</h3><p>作者提出人機團隊溝通的研究架構與後續方法方向。</p></article><article><h3>與本研究的關係</h3><p>給研究定位：我們關心的是溝通『走哪條路』。訊息總量、AI 角色、路徑集中不能互相代替。</p></article></div><p class="source"><a href="https://doi.org/10.1145/3816906">閱讀原文｜§2.2、§3、§5</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide lit" data-title="附錄・文獻 09 Baygi 與 Huysman（2026 卷期）"><div class="kicker">文獻 09　Baygi 與 Huysman（2026 卷期）　｜　Strategic Organization｜理論文章</div><h2>日常小互動，可能是關係形成的途徑</h2><p class="venue"><strong>Strategic Organization</strong><br>Sage 期刊；理論文章　·　<a href="https://www.scimagojr.com/journalsearch.php?q=11800154593&amp;tip=sid">SCImago 2025 Q1｜Education</a></p><div class="grid two matrix"><article><h3>研究方法</h3><p>提出從日常互動隨時間流動的視角理解生成式 AI，並以理論與例子論述；不是資料檢驗。</p></article><article><h3>研究發現</h3><p>提出概念：人在哪裡遇見彼此、如何交換專業與信任，可能隨 AI 使用而重新排列。</p></article><article><h3>作者結論</h3><p>作者主張不宜只評估個別任務，還要追蹤組織成員互動如何長期改變。</p></article><article><h3>與本研究的關係</h3><p>解釋為什麼例行求助值得看。它提供機制視角，不能拿來當社團關係已經變弱的證據。</p></article></div><p class="source"><a href="https://doi.org/10.1177/14761270251385456">閱讀原文｜全文</a></p><aside class="notes">講者提示｜先說研究量到什麼，再說它對社團個案有什麼啟發。不要把個案、預印本、理論文章當成同等證據。</aside></section><section class="slide lit" data-title="附錄・附錄"><div class="kicker">附錄　｜　相鄰概念</div><h2>三個可用來描述社團現象的概念</h2><div class="grid three"><article><h3>共用信箱</h3><p>可作為多人協作的工作空間，也可能本身就使訊息集結。</p><a href="https://research.ibm.com/publications/working-together-inside-an-emailbox">ECSCW 2005</a>（Springer 會議論文集；未標會議等級）</article><article><h3>網絡中介</h3><p>區分某節點是否位於聯絡路徑中，以及整體是否集中於少數節點。</p><a href="https://doi.org/10.2307/270949">Gould 與 Fernandez</a>（Sociological Methodology；期刊方法論）／<a href="https://doi.org/10.1016/0378-8733(78)90021-7">Freeman</a>（Social Networks；期刊方法論）</article><article><h3>組織慣例</h3><p>區分制度上怎麼規定，和成員實際反覆怎麼做。</p><a href="https://doi.org/10.2307/3556620">Feldman 與 Pentland</a>（Administrative Science Quarterly；理論文；<a href='https://www.scimagojr.com/journalsearch.php?q=16036&amp;tip=sid'>SCImago 2025 Q1｜Sociology and Political Science</a>）</article></div><aside class="notes">講者提示｜概念索引，不作為核心實證篇目。</aside></section>
+</div></div>
+<nav aria-label="簡報控制"><button id="prev" aria-label="上一頁">←</button><span id="count" aria-live="polite"></span><button id="next" aria-label="下一頁">→</button><button id="notes" aria-pressed="false">講者提示</button><select id="jump" aria-label="跳轉頁面"></select></nav><div class="progress"></div>
+<script>document.documentElement.classList.add('js');
+const slides=[...document.querySelectorAll('.slide')],prev=document.querySelector('#prev'),next=document.querySelector('#next'),count=document.querySelector('#count'),note=document.querySelector('#notes'),jump=document.querySelector('#jump'),stage=document.querySelector('#stage');
+slides.forEach((s,i)=>{const o=document.createElement('option');o.value=i;o.textContent=(i+1)+' '+(s.dataset.title||'');jump.appendChild(o);const n=document.createElement('div');n.className='pno';n.textContent=(i+1)+' / '+slides.length;s.appendChild(n);s.setAttribute('aria-label','第 '+(i+1)+' 頁');});
+let page=0;
+function fit(){const flow=window.innerWidth<760||window.matchMedia('print').matches;document.body.classList.toggle('flow',flow);if(flow){stage.style.transform='';return;}const w=window.innerWidth,h=window.innerHeight-56;const s=Math.min(w/1280,h/720);stage.style.transform='translate(-50%,-50%) scale('+s+')';}
+function show(n){page=Math.max(0,Math.min(n,slides.length-1));slides.forEach((s,i)=>{s.classList.toggle('active',i===page);s.setAttribute('aria-hidden',String(i!==page));});count.textContent=(page+1)+' / '+slides.length;jump.value=String(page);prev.disabled=page===0;next.disabled=page===slides.length-1;document.querySelector('.progress').style.width=((page+1)/slides.length*100)+'%';history.replaceState(null,'','#s'+(page+1));window.scrollTo(0,0);}
+jump.onchange=()=>show(Number(jump.value));prev.onclick=()=>show(page-1);next.onclick=()=>show(page+1);
+note.onclick=()=>note.setAttribute('aria-pressed',String(document.body.classList.toggle('show-notes')));
+document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName))return;const k=e.key;if(k==='n'||k==='N'){note.click();return;}if(!['ArrowRight','ArrowLeft','ArrowDown','ArrowUp','PageDown','PageUp','Home','End',' '].includes(k))return;e.preventDefault();show(k==='Home'?0:k==='End'?slides.length-1:page+(['ArrowLeft','ArrowUp','PageUp'].includes(k)?-1:1));});
+let tx=null;document.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});document.addEventListener('touchend',e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>60)show(page+(d<0?1:-1));tx=null;});
+window.addEventListener('resize',fit);fit();show((Number(location.hash.slice(2))||1)-1);
 </script></body></html>
